@@ -1,0 +1,3497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unique Sanskrit Classes | Sukanti Kar</title>
+<meta name="description" content="Premium Sanskrit coaching for Class 6–10 (CBSE & ICSE) by Sukanti Kar. Join Unique Sanskrit Classes for personalised learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+  /* ─── CSS VARIABLES ─────────────────────────────────── */
+  :root {
+    --ivory:       #FAF7F0;
+    --ivory-2:     #F3EFE4;
+    --ivory-3:     #EDE7D5;
+    --saffron:     #E8821A;
+    --saffron-lt:  #F4A640;
+    --gold:        #C9922A;
+    --gold-lt:     #E8C77D;
+    --crimson:     #8B1A1A;
+    --ink:         #1A1208;
+    --ink-2:       #2D2416;
+    --ink-3:       #4A3C28;
+    --muted:       #7A6B52;
+    --border:      rgba(201,146,42,0.22);
+    --shadow:      rgba(26,18,8,0.10);
+    --white:       #FFFFFF;
+    --ff-head:     'Cormorant Garamond', Georgia, serif;
+    --ff-deva:     'Noto Serif Devanagari', serif;
+    --ff-body:     'DM Sans', sans-serif;
+    --radius:      14px;
+    --radius-sm:   8px;
+    --ease:        cubic-bezier(.4,0,.2,1);
+    --trans:       0.35s var(--ease);
+  }
+  [data-theme="dark"] {
+    --ivory:       #1A1208;
+    --ivory-2:     #231A0E;
+    --ivory-3:     #2D2210;
+    --ink:         #FAF7F0;
+    --ink-2:       #EDE7D5;
+    --ink-3:       #D4C9AE;
+    --muted:       #A08E6E;
+    --border:      rgba(201,146,42,0.18);
+    --shadow:      rgba(0,0,0,0.4);
+    --white:       #2D2210;
+  }
+
+  /* ─── RESET & BASE ──────────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: var(--ff-body);
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.65;
+    transition: background var(--trans), color var(--trans);
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; }
+  a { text-decoration: none; color: inherit; }
+  button { cursor: pointer; border: none; background: none; font-family: inherit; }
+  ul { list-style: none; }
+  input, textarea, select {
+    font-family: var(--ff-body);
+    font-size: 0.95rem;
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+    width: 100%;
+    background: var(--white);
+    color: var(--ink);
+    transition: border-color var(--trans), box-shadow var(--trans);
+    outline: none;
+  }
+  input:focus, textarea:focus, select:focus {
+    border-color: var(--saffron);
+    box-shadow: 0 0 0 3px rgba(232,130,26,0.12);
+  }
+  .devanagari { font-family: var(--ff-deva); }
+
+  /* ─── SCROLLBAR ─────────────────────────────────────── */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--ivory-2); }
+  ::-webkit-scrollbar-thumb { background: var(--gold-lt); border-radius: 99px; }
+
+  /* ─── PAGES ─────────────────────────────────────────── */
+  .page { display: none; min-height: 100vh; }
+  .page.active { display: block; }
+
+  /* ─── TYPOGRAPHY ────────────────────────────────────── */
+  h1,h2,h3,h4 { font-family: var(--ff-head); font-weight: 600; line-height: 1.2; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+  h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+  h3 { font-size: clamp(1.25rem, 3vw, 1.7rem); }
+  .caption { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+  .gold-text { color: var(--gold); }
+  .saffron-text { color: var(--saffron); }
+
+  /* ─── LAYOUT ────────────────────────────────────────── */
+  .container { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
+  .section { padding: 5rem 0; }
+  .section-sm { padding: 3rem 0; }
+
+  /* ─── DIVIDER ────────────────────────────────────────── */
+  .ornament {
+    display: flex; align-items: center; gap: 0.75rem;
+    margin: 0.6rem 0 1.4rem;
+    color: var(--gold);
+  }
+  .ornament::before, .ornament::after {
+    content: ''; flex: 1; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-lt), transparent);
+  }
+  .ornament span { font-family: var(--ff-deva); font-size: 1.1rem; }
+
+  /* ─── BUTTONS ────────────────────────────────────────── */
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.75rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all var(--trans);
+    letter-spacing: 0.02em;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(232,130,26,0.35);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(232,130,26,0.45);
+  }
+  .btn-outline {
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    background: transparent;
+  }
+  .btn-outline:hover {
+    background: var(--gold);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+  .btn-ghost {
+    color: var(--ink-3);
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+  }
+  .btn-ghost:hover { background: var(--ivory-3); }
+  .btn-sm { padding: 0.55rem 1.2rem; font-size: 0.88rem; }
+  .btn-whatsapp {
+    background: #25D366;
+    color: #fff;
+    box-shadow: 0 4px 14px rgba(37,211,102,0.35);
+  }
+  .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(37,211,102,0.45); }
+
+  /* ─── CARD ───────────────────────────────────────────── */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.8rem;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px var(--shadow);
+  }
+
+  /* ─── BADGE ──────────────────────────────────────────── */
+  .badge {
+    display: inline-block;
+    padding: 0.25rem 0.85rem;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+  }
+  .badge-saffron { background: rgba(232,130,26,0.12); color: var(--saffron); }
+  .badge-gold    { background: rgba(201,146,42,0.12); color: var(--gold); }
+  .badge-crimson { background: rgba(139,26,26,0.10); color: var(--crimson); }
+
+  /* ─── NAVBAR ─────────────────────────────────────────── */
+  .navbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(250,247,240,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    transition: background var(--trans);
+  }
+  [data-theme="dark"] .navbar { background: rgba(26,18,8,0.92); }
+  .navbar-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px; max-width: 1160px; margin: 0 auto; padding: 0 1.5rem;
+  }
+  .navbar-logo {
+    display: flex; align-items: center; gap: 0.75rem;
+    font-family: var(--ff-head); font-size: 1.25rem; font-weight: 700;
+    color: var(--ink);
+  }
+  .navbar-logo .logo-icon {
+    width: 42px; height: 42px;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--ff-deva); font-size: 1.3rem; color: #fff; font-weight: 600;
+    box-shadow: 0 3px 10px rgba(232,130,26,0.3);
+  }
+  .navbar-logo span.sub { display: block; font-size: 0.7rem; color: var(--muted); font-family: var(--ff-body); font-weight: 400; letter-spacing: 0.05em; }
+  .nav-links { display: flex; align-items: center; gap: 0.25rem; }
+  .nav-links a {
+    padding: 0.5rem 0.9rem; border-radius: 50px; font-size: 0.9rem; font-weight: 500;
+    color: var(--ink-3); transition: all var(--trans);
+  }
+  .nav-links a:hover, .nav-links a.active { background: var(--ivory-3); color: var(--ink); }
+  .nav-links a.active { color: var(--saffron); }
+  .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; padding: 8px; border-radius: 8px; }
+  .hamburger span { display: block; width: 22px; height: 2px; background: var(--ink); border-radius: 2px; transition: all 0.3s; }
+  .mobile-menu {
+    display: none; position: fixed; top: 68px; left: 0; right: 0;
+    background: var(--ivory); border-bottom: 1px solid var(--border);
+    padding: 1rem 1.5rem; z-index: 999;
+    animation: slideDown 0.3s var(--ease);
+  }
+  .mobile-menu.open { display: flex; flex-direction: column; gap: 0.25rem; }
+  .mobile-menu a { padding: 0.75rem 1rem; border-radius: 10px; font-weight: 500; color: var(--ink-3); }
+  .mobile-menu a:hover { background: var(--ivory-3); }
+  @keyframes slideDown { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:translateY(0); } }
+
+  /* ─── DARK MODE TOGGLE ───────────────────────────────── */
+  .theme-toggle {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--ivory-3); border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem; transition: all var(--trans); cursor: pointer;
+  }
+  .theme-toggle:hover { background: var(--ivory-2); }
+
+  /* ─── HERO ───────────────────────────────────────────── */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    background: var(--ivory);
+    padding-top: 68px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background:
+      radial-gradient(ellipse 70% 60% at 80% 30%, rgba(232,130,26,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 50% at 20% 80%, rgba(201,146,42,0.07) 0%, transparent 55%);
+  }
+  .hero-mandala {
+    position: absolute; right: -60px; top: 50%; transform: translateY(-50%);
+    width: min(560px, 55vw); height: min(560px, 55vw);
+    opacity: 0.07;
+    animation: spin 90s linear infinite;
+  }
+  @keyframes spin { to { transform: translateY(-50%) rotate(360deg); } }
+  .hero-content { position: relative; z-index: 1; max-width: 640px; }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.4rem 1rem; border-radius: 50px;
+    background: rgba(232,130,26,0.1); border: 1px solid rgba(232,130,26,0.25);
+    color: var(--saffron); font-size: 0.82rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    margin-bottom: 1.4rem;
+    animation: fadeUp 0.8s var(--ease) both;
+  }
+  .hero-eyebrow .dot { width: 6px; height: 6px; background: var(--saffron); border-radius: 50%; }
+  .hero h1 { animation: fadeUp 0.8s 0.1s var(--ease) both; }
+  .hero h1 em { font-style: italic; color: var(--gold); }
+  .hero-tagline {
+    font-size: 1.08rem; color: var(--muted); margin: 1.2rem 0 2rem;
+    max-width: 480px; line-height: 1.7;
+    animation: fadeUp 0.8s 0.2s var(--ease) both;
+  }
+  .hero-devanagari {
+    font-family: var(--ff-deva); font-size: 1.15rem; color: var(--gold);
+    margin-bottom: 0.4rem; opacity: 0.7;
+    animation: fadeUp 0.8s 0.15s var(--ease) both;
+  }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; animation: fadeUp 0.8s 0.3s var(--ease) both; }
+  .hero-stats {
+    display: flex; flex-wrap: wrap; gap: 2rem;
+    margin-top: 3rem; padding-top: 2rem;
+    border-top: 1px solid var(--border);
+    animation: fadeUp 0.8s 0.4s var(--ease) both;
+  }
+  .stat-item .num { font-family: var(--ff-head); font-size: 2rem; font-weight: 700; color: var(--gold); }
+  .stat-item .lbl { font-size: 0.82rem; color: var(--muted); }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+
+  /* ─── FEATURES STRIP ─────────────────────────────────── */
+  .features-strip {
+    background: var(--ivory-2);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 1.2rem 0;
+  }
+  .features-strip-inner {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 2.5rem;
+    align-items: center;
+  }
+  .feat-pill {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.88rem; color: var(--ink-3); font-weight: 500;
+  }
+  .feat-pill .icon { color: var(--saffron); font-size: 1rem; }
+
+  /* ─── SECTION HEADER ─────────────────────────────────── */
+  .section-header { text-align: center; margin-bottom: 3rem; }
+  .section-header h2 { margin-bottom: 0.6rem; }
+  .section-header p { color: var(--muted); max-width: 520px; margin: 0 auto; }
+
+  /* ─── COURSE CARDS ───────────────────────────────────── */
+  .courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .course-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .course-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px var(--shadow); }
+  .course-card-header {
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    padding: 1.5rem 1.8rem;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+  .course-card-header::after {
+    content: attr(data-class);
+    position: absolute; right: 1rem; top: 50%; transform: translateY(-50%);
+    font-family: var(--ff-deva); font-size: 3.5rem; opacity: 0.18; font-weight: 700;
+  }
+  .course-card-header .class-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; opacity: 0.85; margin-bottom: 0.3rem; }
+  .course-card-header h3 { font-size: 1.5rem; font-weight: 700; color: #fff; }
+  .course-card-body { padding: 1.5rem 1.8rem; }
+  .course-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.2rem; }
+  .course-syllabus li {
+    padding: 0.3rem 0; font-size: 0.88rem; color: var(--ink-3);
+    display: flex; align-items: baseline; gap: 0.5rem;
+  }
+  .course-syllabus li::before { content: '✦'; color: var(--saffron); font-size: 0.5rem; }
+  .course-footer {
+    border-top: 1px solid var(--border);
+    padding: 1.2rem 1.8rem;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .course-fee .amount { font-family: var(--ff-head); font-size: 1.5rem; font-weight: 700; color: var(--gold); }
+  .course-fee .period { font-size: 0.78rem; color: var(--muted); }
+
+  /* ─── TESTIMONIALS ───────────────────────────────────── */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .testimonial-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.8rem;
+    position: relative;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .testimonial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px var(--shadow); }
+  .testimonial-card::before {
+    content: '"';
+    font-family: var(--ff-head); font-size: 5rem; line-height: 0;
+    color: var(--gold-lt); position: absolute; top: 1.5rem; right: 1.5rem;
+    opacity: 0.5;
+  }
+  .testimonial-stars { color: var(--saffron); font-size: 0.85rem; margin-bottom: 0.75rem; }
+  .testimonial-text { font-size: 0.95rem; color: var(--ink-3); line-height: 1.7; margin-bottom: 1.2rem; }
+  .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+  .testimonial-avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-family: var(--ff-head); font-size: 1.1rem; font-weight: 700;
+  }
+  .testimonial-author .name { font-weight: 600; font-size: 0.92rem; }
+  .testimonial-author .meta { font-size: 0.78rem; color: var(--muted); }
+
+  /* ─── ABOUT ──────────────────────────────────────────── */
+  .about-profile {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 4rem; align-items: center;
+  }
+  .profile-card {
+    background: linear-gradient(160deg, var(--ivory-2), var(--ivory-3));
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    text-align: center;
+  }
+  .profile-avatar {
+    width: 130px; height: 130px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    margin: 0 auto 1.2rem;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--ff-head); font-size: 3.5rem; color: #fff; font-weight: 700;
+    border: 4px solid rgba(201,146,42,0.3);
+    box-shadow: 0 8px 28px rgba(232,130,26,0.25);
+  }
+  .profile-name { font-family: var(--ff-head); font-size: 1.8rem; font-weight: 700; margin-bottom: 0.3rem; }
+  .profile-role { color: var(--muted); font-size: 0.88rem; }
+  .profile-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 1.2rem; }
+  .about-highlights { display: grid; gap: 1.5rem; margin-top: 2rem; }
+  .highlight-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .highlight-icon {
+    width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0;
+    background: rgba(232,130,26,0.1);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+  }
+
+  /* ─── CONTACT ────────────────────────────────────────── */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 3rem; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .contact-item-icon {
+    width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0;
+    background: linear-gradient(135deg, rgba(232,130,26,0.15), rgba(201,146,42,0.15));
+    border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+  }
+  .contact-form-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2rem;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .form-group { margin-bottom: 1.2rem; }
+  .form-group label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--ink-3); margin-bottom: 0.5rem; letter-spacing: 0.04em; }
+
+  /* ─── DEMO FORM ──────────────────────────────────────── */
+  .demo-hero {
+    background: linear-gradient(160deg, var(--ivory), var(--ivory-3));
+    border-bottom: 1px solid var(--border);
+    padding: 4rem 0 3rem;
+    text-align: center;
+  }
+  .demo-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    max-width: 580px; margin: 0 auto;
+    box-shadow: 0 12px 40px var(--shadow);
+  }
+
+  /* ─── RESULTS PAGE ───────────────────────────────────── */
+  .results-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; }
+  .result-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.8rem; text-align: center;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .result-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px var(--shadow); }
+  .score-ring {
+    width: 90px; height: 90px; border-radius: 50%;
+    background: conic-gradient(var(--saffron) calc(var(--pct) * 1%), var(--ivory-3) 0%);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1rem;
+    box-shadow: inset 0 0 0 10px var(--white);
+  }
+  .score-ring .inner { font-family: var(--ff-head); font-size: 1.2rem; font-weight: 700; color: var(--gold); }
+
+  /* ─── BLOG ───────────────────────────────────────────── */
+  .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; }
+  .blog-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .blog-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px var(--shadow); }
+  .blog-card-img {
+    height: 200px;
+    background: linear-gradient(135deg, var(--ivory-3), var(--ivory-2));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--ff-deva); font-size: 3rem; color: var(--gold-lt);
+  }
+  .blog-card-body { padding: 1.5rem; }
+  .blog-meta { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.5rem; }
+  .blog-title { font-family: var(--ff-head); font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; line-height: 1.4; }
+  .blog-excerpt { font-size: 0.88rem; color: var(--ink-3); line-height: 1.6; }
+
+  /* ─── RESOURCES ──────────────────────────────────────── */
+  .resources-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  .resource-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    display: flex; gap: 1rem; align-items: center;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .resource-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px var(--shadow); }
+  .resource-icon {
+    width: 52px; height: 52px; border-radius: 12px; flex-shrink: 0;
+    background: linear-gradient(135deg, var(--saffron), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; color: #fff;
+  }
+  .resource-info .title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.25rem; }
+  .resource-info .meta { font-size: 0.78rem; color: var(--muted); }
+
+  /* ─── STUDENT DASHBOARD ──────────────────────────────── */
+  .dashboard-layout { display: grid; grid-template-columns: 240px 1fr; gap: 2rem; min-height: calc(100vh - 68px); padding-top: 68px; }
+  .dashboard-sidebar {
+    background: var(--white);
+    border-right: 1px solid var(--border);
+    padding: 2rem 1.2rem;
+    position: sticky; top: 68px; height: calc(100vh - 68px);
+    overflow-y: auto;
+  }
+  .sidebar-nav { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 1.5rem; }
+  .sidebar-nav a {
+    display: flex; align-items: center; gap: 0.75rem;
+    padding: 0.7rem 1rem; border-radius: 10px;
+    font-size: 0.9rem; font-weight: 500; color: var(--ink-3);
+    transition: all var(--trans);
+  }
+  .sidebar-nav a:hover, .sidebar-nav a.active { background: rgba(232,130,26,0.1); color: var(--saffron); }
+  .sidebar-nav a .icon { font-size: 1.1rem; }
+  .dashboard-main { padding: 2rem; }
+  .dashboard-welcome { margin-bottom: 2rem; }
+  .dashboard-welcome h2 { font-size: 1.6rem; }
+  .dashboard-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.2rem; margin-bottom: 2rem; }
+  .dash-stat-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.4rem;
+  }
+  .dash-stat-card .icon { font-size: 1.6rem; margin-bottom: 0.6rem; }
+  .dash-stat-card .value { font-family: var(--ff-head); font-size: 2rem; font-weight: 700; color: var(--gold); }
+  .dash-stat-card .label { font-size: 0.82rem; color: var(--muted); }
+
+  /* ─── ADMIN DASHBOARD ────────────────────────────────── */
+  .admin-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; }
+  .admin-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.8rem;
+    cursor: pointer;
+    transition: all var(--trans);
+  }
+  .admin-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px var(--shadow); border-color: var(--saffron); }
+  .admin-card .icon { font-size: 2rem; margin-bottom: 0.75rem; }
+  .admin-card h3 { font-size: 1.15rem; margin-bottom: 0.3rem; }
+  .admin-card p { font-size: 0.85rem; color: var(--muted); }
+  .table-container { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  thead { background: var(--ivory-2); }
+  th { padding: 0.9rem 1.2rem; text-align: left; font-size: 0.8rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+  td { padding: 0.9rem 1.2rem; border-top: 1px solid var(--border); font-size: 0.9rem; }
+  tr:hover td { background: var(--ivory); }
+
+  /* ─── MCQ TEST ───────────────────────────────────────── */
+  .test-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    max-width: 700px; margin: 0 auto;
+  }
+  .test-progress { height: 4px; background: var(--ivory-3); border-radius: 2px; margin-bottom: 2rem; }
+  .test-progress-fill { height: 100%; background: linear-gradient(90deg, var(--saffron), var(--gold)); border-radius: 2px; transition: width 0.4s var(--ease); }
+  .question-text { font-family: var(--ff-head); font-size: 1.3rem; margin-bottom: 1.5rem; line-height: 1.5; }
+  .options { display: flex; flex-direction: column; gap: 0.75rem; }
+  .option {
+    padding: 1rem 1.2rem;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all var(--trans);
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .option:hover { border-color: var(--saffron); background: rgba(232,130,26,0.05); }
+  .option.selected { border-color: var(--saffron); background: rgba(232,130,26,0.08); }
+  .option.correct { border-color: #22c55e; background: rgba(34,197,94,0.08); }
+  .option.wrong { border-color: #ef4444; background: rgba(239,68,68,0.08); }
+  .option-letter {
+    width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
+    background: var(--ivory-3);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 0.85rem;
+  }
+
+  /* ─── CTA BANNER ─────────────────────────────────────── */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--saffron), var(--gold), var(--crimson));
+    padding: 4rem 0; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .cta-banner::before {
+    content: 'ॐ'; font-family: var(--ff-deva);
+    font-size: 20rem; color: rgba(255,255,255,0.04);
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    pointer-events: none;
+  }
+  .cta-banner h2 { color: #fff; margin-bottom: 0.75rem; }
+  .cta-banner p { color: rgba(255,255,255,0.85); margin-bottom: 2rem; font-size: 1.05rem; }
+  .cta-banner .btn-white {
+    background: #fff; color: var(--saffron);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  }
+  .cta-banner .btn-white:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0,0,0,0.25); }
+
+  /* ─── FOOTER ─────────────────────────────────────────── */
+  .footer {
+    background: var(--ink);
+    color: rgba(250,247,240,0.8);
+    padding: 4rem 0 2rem;
+  }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+  .footer-brand .logo { font-family: var(--ff-head); font-size: 1.4rem; color: var(--gold-lt); margin-bottom: 0.75rem; }
+  .footer-brand p { font-size: 0.88rem; line-height: 1.7; color: rgba(250,247,240,0.55); }
+  .footer-col h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-lt); margin-bottom: 1rem; }
+  .footer-col ul li { margin-bottom: 0.6rem; }
+  .footer-col ul li a { font-size: 0.88rem; color: rgba(250,247,240,0.55); transition: color var(--trans); }
+  .footer-col ul li a:hover { color: var(--gold-lt); }
+  .footer-bottom { border-top: 1px solid rgba(250,247,240,0.1); padding-top: 1.5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.82rem; color: rgba(250,247,240,0.4); }
+  .footer-devanagari { font-family: var(--ff-deva); color: var(--gold-lt); font-size: 1rem; opacity: 0.7; }
+
+  /* ─── MAP PLACEHOLDER ────────────────────────────────── */
+  .map-placeholder {
+    height: 280px;
+    background: var(--ivory-2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.75rem; color: var(--muted);
+  }
+
+  /* ─── LOGIN PAGE ─────────────────────────────────────── */
+  .auth-container {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding-top: 68px; background: var(--ivory);
+  }
+  .auth-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    width: 100%; max-width: 420px;
+    box-shadow: 0 16px 48px var(--shadow);
+  }
+  .auth-logo { text-align: center; margin-bottom: 2rem; }
+  .auth-tabs { display: flex; border-radius: 10px; background: var(--ivory-2); padding: 4px; margin-bottom: 1.5rem; }
+  .auth-tab {
+    flex: 1; text-align: center; padding: 0.6rem; border-radius: 8px;
+    font-size: 0.88rem; font-weight: 500; cursor: pointer; transition: all var(--trans);
+    color: var(--muted);
+  }
+  .auth-tab.active { background: var(--white); color: var(--ink); box-shadow: 0 2px 8px var(--shadow); }
+
+  /* ─── YOUTUBE SECTION ────────────────────────────────── */
+  .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+  .video-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .video-card:hover { transform: translateY(-3px); box-shadow: 0 10px 28px var(--shadow); }
+  .video-thumb {
+    aspect-ratio: 16/9;
+    background: var(--ink-2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 3rem; color: rgba(255,255,255,0.2);
+    position: relative; cursor: pointer; overflow: hidden;
+  }
+  .video-thumb iframe { width: 100%; height: 100%; border: none; position: absolute; inset: 0; }
+  .video-info { padding: 1.2rem; }
+  .video-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
+  .video-meta { font-size: 0.78rem; color: var(--muted); }
+
+  /* ─── NOTIFICATION TOAST ─────────────────────────────── */
+  .toast-container { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 9999; display: flex; flex-direction: column; gap: 0.75rem; }
+  .toast {
+    background: var(--ink);
+    color: var(--ivory);
+    padding: 0.9rem 1.3rem;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    display: flex; align-items: center; gap: 0.6rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    animation: toastIn 0.4s var(--ease) both;
+    max-width: 320px;
+  }
+  .toast.success { border-left: 4px solid #22c55e; }
+  .toast.error   { border-left: 4px solid #ef4444; }
+  .toast.info    { border-left: 4px solid var(--saffron); }
+  @keyframes toastIn { from { opacity:0; transform:translateY(20px) scale(0.95); } to { opacity:1; transform:translateY(0) scale(1); } }
+
+  /* ─── FLOAT WHATSAPP ─────────────────────────────────── */
+  .wa-float {
+    position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 999;
+    width: 52px; height: 52px; border-radius: 50%;
+    background: #25D366;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem; color: #fff;
+    box-shadow: 0 6px 20px rgba(37,211,102,0.45);
+    cursor: pointer;
+    transition: all var(--trans);
+    text-decoration: none;
+  }
+  .wa-float:hover { transform: scale(1.1); }
+
+  /* ─── ACCORDION (FAQ) ────────────────────────────────── */
+  .faq-item { border-bottom: 1px solid var(--border); }
+  .faq-q {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.1rem 0; cursor: pointer; font-weight: 500;
+    transition: color var(--trans);
+  }
+  .faq-q:hover { color: var(--saffron); }
+  .faq-q .arrow { transition: transform 0.3s var(--ease); font-size: 0.8rem; color: var(--muted); }
+  .faq-q.open .arrow { transform: rotate(180deg); }
+  .faq-a { font-size: 0.92rem; color: var(--ink-3); line-height: 1.7; padding-bottom: 1.1rem; display: none; }
+  .faq-a.open { display: block; }
+
+  /* ─── TIMETABLE ──────────────────────────────────────── */
+  .timetable { overflow-x: auto; }
+  .timetable table { min-width: 600px; }
+  .timetable th { background: linear-gradient(135deg, var(--saffron), var(--gold)); color: #fff; }
+  .time-slot {
+    padding: 0.5rem; border-radius: 6px; font-size: 0.8rem;
+    text-align: center; font-weight: 500;
+  }
+  .time-slot.active { background: rgba(232,130,26,0.12); color: var(--saffron); }
+
+  /* ─── RESPONSIVE ─────────────────────────────────────── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-profile { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .dashboard-layout { grid-template-columns: 1fr; }
+    .dashboard-sidebar { position: static; height: auto; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    .hero-stats { gap: 1.2rem; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-ctas { flex-direction: column; align-items: flex-start; }
+    .demo-card { padding: 1.5rem; }
+    .auth-card { padding: 1.5rem; margin: 1rem; }
+  }
+
+  /* ─── ANIMATIONS ON SCROLL ───────────────────────────── */
+  .reveal {
+    opacity: 0; transform: translateY(24px);
+    transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  /* ─── PAGE TRANSITIONS ───────────────────────────────── */
+  .page { animation: pageFadeIn 0.45s var(--ease) both; }
+  @keyframes pageFadeIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+
+  /* ─── MISC ───────────────────────────────────────────── */
+  .mt-1 { margin-top: 0.5rem; }
+  .mt-2 { margin-top: 1rem; }
+  .mt-3 { margin-top: 1.5rem; }
+  .text-center { text-align: center; }
+  .text-muted { color: var(--muted); }
+  .flex { display: flex; }
+  .gap-1 { gap: 0.5rem; }
+  .gap-2 { gap: 1rem; }
+  .items-center { align-items: center; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .page-hero {
+    background: linear-gradient(160deg, var(--ivory), var(--ivory-3));
+    padding: 6rem 0 3rem;
+    border-bottom: 1px solid var(--border);
+    text-align: center;
+  }
+  /* ─── LIVE CLASS SYSTEM ──────────────────────────────── */
+  @keyframes livePulse {
+    0%,100% { opacity:1; transform:scale(1); }
+    50%      { opacity:0.4; transform:scale(1.5); }
+  }
+  .live-badge {
+    display:inline-flex;align-items:center;gap:0.4rem;
+    background:rgba(220,38,38,0.12);color:#dc2626;
+    padding:0.2rem 0.75rem;border-radius:50px;font-size:0.78rem;font-weight:600;
+    letter-spacing:0.04em;
+  }
+  .live-badge .dot {
+    width:6px;height:6px;background:#dc2626;border-radius:50%;
+    animation:livePulse 1.2s ease infinite;
+  }
+  .class-card {
+    background:var(--white);border:1px solid var(--border);border-radius:var(--radius);
+    padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:0.75rem;
+    transition:transform var(--trans),box-shadow var(--trans);
+  }
+  .class-card:hover { transform:translateY(-3px);box-shadow:0 10px 28px var(--shadow); }
+  .class-card-header { display:flex;justify-content:space-between;align-items:flex-start;gap:1rem; }
+  .class-card-meta { font-size:0.82rem;color:var(--muted);display:flex;gap:1rem;flex-wrap:wrap; }
+  .class-card-actions { display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center; }
+  .jitsi-modal {
+    position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.9);
+    display:flex;flex-direction:column;
+  }
+  .jitsi-modal-bar {
+    background:var(--ink);padding:0.75rem 1.5rem;
+    display:flex;align-items:center;justify-content:space-between;color:#fff;
+    flex-shrink:0;
+  }
+  .jitsi-modal-bar strong { font-family:var(--ff-head);font-size:1.1rem; }
+  .jitsi-modal iframe { flex:1;width:100%;border:none; }
+  .recording-modal {
+    position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.92);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem;
+  }
+  .recording-modal iframe { width:100%;max-width:900px;aspect-ratio:16/9;border:none;border-radius:10px; }
+  .recording-modal-close {
+    position:absolute;top:1rem;right:1rem;background:rgba(255,255,255,0.12);
+    border:none;color:#fff;width:42px;height:42px;border-radius:50%;
+    font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  }
+  .live-now-banner {
+    position:fixed;bottom:5.5rem;left:50%;transform:translateX(-50%);
+    background:linear-gradient(135deg,#dc2626,#b91c1c);
+    color:#fff;padding:0.85rem 1.8rem;border-radius:50px;
+    display:flex;align-items:center;gap:1rem;
+    box-shadow:0 8px 28px rgba(220,38,38,0.5);
+    z-index:1500;animation:fadeUp 0.4s var(--ease) both;
+    font-size:0.92rem;font-weight:500;white-space:nowrap;
+  }
+  @media(max-width:600px) {
+    .live-now-banner { bottom:1rem;left:1rem;right:1rem;transform:none;white-space:normal;flex-wrap:wrap; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ████████████████ NAVBAR ████████████████ -->
+<nav class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#" class="navbar-logo" onclick="navigate('home')">
+      <div class="logo-icon">ॐ</div>
+      <div>
+        <div>Unique Sanskrit Classes</div>
+        <span class="sub">Sukanti Kar · Est. 2015</span>
+      </div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#" onclick="navigate('home')"         data-page="home">Home</a>
+      <a href="#" onclick="navigate('about')"        data-page="about">About</a>
+      <a href="#" onclick="navigate('courses')"      data-page="courses">Courses</a>
+      <a href="#" onclick="navigate('live-classes')" data-page="live-classes">🔴 Live</a>
+      <a href="#" onclick="navigate('results')"      data-page="results">Results</a>
+      <a href="#" onclick="navigate('blog')"         data-page="blog">Blog</a>
+      <a href="#" onclick="navigate('contact')"      data-page="contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark mode" onclick="toggleTheme()">🌙</button>
+      <a href="#" onclick="navigate('demo')" class="btn btn-primary btn-sm">Book Demo</a>
+      <a href="#" onclick="navigate('login')" class="btn btn-outline btn-sm" id="navLoginBtn">Login</a>
+      <button onclick="logout()" class="btn btn-outline btn-sm" id="navLogoutBtn" style="display:none">Logout</button>
+      <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="navigate('home');toggleMobileMenu()">🏠 Home</a>
+  <a href="#" onclick="navigate('about');toggleMobileMenu()">👤 About</a>
+  <a href="#" onclick="navigate('courses');toggleMobileMenu()">📚 Courses</a>
+  <a href="#" onclick="navigate('live-classes');toggleMobileMenu()">🔴 Live Classes</a>
+  <a href="#" onclick="navigate('results');toggleMobileMenu()">🏆 Results</a>
+  <a href="#" onclick="navigate('blog');toggleMobileMenu()">✍️ Blog</a>
+  <a href="#" onclick="navigate('resources');toggleMobileMenu()">📄 Resources</a>
+  <a href="#" onclick="navigate('contact');toggleMobileMenu()">📞 Contact</a>
+  <a href="#" onclick="navigate('demo');toggleMobileMenu()" style="color:var(--saffron);font-weight:600;">🎯 Book Demo Class</a>
+</div>
+
+<!-- ████████████████ TOAST CONTAINER ████████████████ -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- WhatsApp Float -->
+<a class="wa-float" href="https://wa.me/919876543210?text=Hello%2C%20I%20want%20to%20know%20more%20about%20Unique%20Sanskrit%20Classes" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- ████████████████ HOME PAGE ████████████████ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <svg class="hero-mandala" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="95" stroke="currentColor" stroke-width="0.5"/>
+      <circle cx="100" cy="100" r="75" stroke="currentColor" stroke-width="0.5"/>
+      <circle cx="100" cy="100" r="55" stroke="currentColor" stroke-width="0.5"/>
+      <circle cx="100" cy="100" r="35" stroke="currentColor" stroke-width="0.5"/>
+      <g stroke="currentColor" stroke-width="0.5">
+        <line x1="5" y1="100" x2="195" y2="100"/>
+        <line x1="100" y1="5" x2="100" y2="195"/>
+        <line x1="29.3" y1="29.3" x2="170.7" y2="170.7"/>
+        <line x1="170.7" y1="29.3" x2="29.3" y2="170.7"/>
+        <line x1="5" y1="62" x2="195" y2="138"/>
+        <line x1="5" y1="138" x2="195" y2="62"/>
+        <line x1="62" y1="5" x2="138" y2="195"/>
+        <line x1="138" y1="5" x2="62" y2="195"/>
+      </g>
+      <text x="100" y="108" font-family="Noto Serif Devanagari,serif" font-size="22" fill="currentColor" text-anchor="middle">ॐ</text>
+    </svg>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow"><span class="dot"></span>Premium Sanskrit Coaching · Class 6–10</div>
+        <div class="hero-devanagari">विद्या ददाति विनयम्</div>
+        <h1>Learn <em>Sanskrit</em> with Confidence &amp; Clarity</h1>
+        <p class="hero-tagline">Expert coaching by Sukanti Kar for CBSE &amp; ICSE students. Build a strong foundation with personalised attention and proven methodology.</p>
+        <div class="hero-ctas">
+          <a href="#" onclick="navigate('demo')" class="btn btn-primary">🎯 Book Demo Class</a>
+          <a href="#" onclick="navigate('courses')" class="btn btn-outline">Explore Courses</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><div class="num">200+</div><div class="lbl">Students Taught</div></div>
+          <div class="stat-item"><div class="num">10+</div><div class="lbl">Years Experience</div></div>
+          <div class="stat-item"><div class="num">95%</div><div class="lbl">Score Improvement</div></div>
+          <div class="stat-item"><div class="num">5⭐</div><div class="lbl">Parent Reviews</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <div class="features-strip">
+    <div class="features-strip-inner">
+      <div class="feat-pill"><span class="icon">✦</span> CBSE Curriculum</div>
+      <div class="feat-pill"><span class="icon">✦</span> ICSE Curriculum</div>
+      <div class="feat-pill"><span class="icon">✦</span> Class 6–10</div>
+      <div class="feat-pill"><span class="icon">✦</span> Online &amp; Offline</div>
+      <div class="feat-pill"><span class="icon">✦</span> Small Batches</div>
+      <div class="feat-pill"><span class="icon">✦</span> Doubt Clearing</div>
+      <div class="feat-pill"><span class="icon">✦</span> Free Study Material</div>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:var(--ivory-2)">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Why Choose Us</p>
+        <div class="ornament"><span>✦</span></div>
+        <h2>Sanskrit Learning, <em>Reimagined</em></h2>
+        <p>A structured, modern approach to an ancient language — designed for today's board examination requirements.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem;">
+        <div class="card reveal reveal-delay-1">
+          <div style="font-size:2rem;margin-bottom:1rem;">🎯</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Board-Focused Teaching</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">Curriculum perfectly aligned with CBSE &amp; ICSE question patterns and marking schemes.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div style="font-size:2rem;margin-bottom:1rem;">👩‍🏫</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Personalised Attention</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">Small batches ensure every student gets individual focus, guidance and timely feedback.</p>
+        </div>
+        <div class="card reveal reveal-delay-3">
+          <div style="font-size:2rem;margin-bottom:1rem;">📖</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Concept-First Approach</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">We build grammar roots and vocabulary systematically — not just rote memorisation.</p>
+        </div>
+        <div class="card reveal reveal-delay-1">
+          <div style="font-size:2rem;margin-bottom:1rem;">📝</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Regular Tests</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">Weekly MCQ tests and chapter-wise practice to keep students exam-ready throughout the year.</p>
+        </div>
+        <div class="card reveal reveal-delay-2">
+          <div style="font-size:2rem;margin-bottom:1rem;">📱</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Hybrid Learning</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">Attend classes in-person or online with the same quality of instruction and support.</p>
+        </div>
+        <div class="card reveal reveal-delay-3">
+          <div style="font-size:2rem;margin-bottom:1rem;">💡</div>
+          <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">Free Study Resources</h3>
+          <p style="font-size:0.9rem;color:var(--muted)">PDF notes, grammar charts, and practice papers provided at no extra cost to all enrolled students.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">Our Courses</p>
+        <div class="ornament"><span>✦</span></div>
+        <h2>Courses for Every Class</h2>
+        <p>Structured programmes tailored to each grade's syllabus and examination requirements.</p>
+      </div>
+      <div class="courses-grid">
+        <div class="course-card reveal reveal-delay-1" data-class="VI">
+          <div class="course-card-header">
+            <div class="class-label">Class</div>
+            <h3>Class VI</h3>
+          </div>
+          <div class="course-card-body">
+            <div class="course-meta">
+              <span class="badge badge-saffron">CBSE</span>
+              <span class="badge badge-gold">ICSE</span>
+            </div>
+            <ul class="course-syllabus">
+              <li>Introduction to Devanagari Script</li>
+              <li>Basic Grammar &amp; Sandhi</li>
+              <li>Simple Sentences &amp; Vocabulary</li>
+              <li>Slokas &amp; Subhashitani</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-fee"><div class="amount">₹600</div><div class="period">per month</div></div>
+            <a href="#" onclick="navigate('demo')" class="btn btn-primary btn-sm">Enroll</a>
+          </div>
+        </div>
+        <div class="course-card reveal reveal-delay-2" data-class="VII">
+          <div class="course-card-header">
+            <div class="class-label">Class</div>
+            <h3>Class VII</h3>
+          </div>
+          <div class="course-card-body">
+            <div class="course-meta">
+              <span class="badge badge-saffron">CBSE</span>
+              <span class="badge badge-gold">ICSE</span>
+            </div>
+            <ul class="course-syllabus">
+              <li>Karaka &amp; Vibhakti</li>
+              <li>Dhatu Rupa Practice</li>
+              <li>Translation Exercises</li>
+              <li>Prose &amp; Poetry comprehension</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-fee"><div class="amount">₹650</div><div class="period">per month</div></div>
+            <a href="#" onclick="navigate('demo')" class="btn btn-primary btn-sm">Enroll</a>
+          </div>
+        </div>
+        <div class="course-card reveal reveal-delay-3" data-class="VIII">
+          <div class="course-card-header">
+            <div class="class-label">Class</div>
+            <h3>Class VIII</h3>
+          </div>
+          <div class="course-card-body">
+            <div class="course-meta">
+              <span class="badge badge-saffron">CBSE</span>
+              <span class="badge badge-gold">ICSE</span>
+            </div>
+            <ul class="course-syllabus">
+              <li>Samaas &amp; Krit Pratyaya</li>
+              <li>Advanced Grammar Rules</li>
+              <li>Essay &amp; Paragraph Writing</li>
+              <li>Board Paper Practice</li>
+            </ul>
+          </div>
+          <div class="course-footer">
+            <div class="course-fee"><div class="amount">₹700</div><div class="period">per month</div></div>
+            <a href="#" onclick="navigate('demo')" class="btn btn-primary btn-sm">Enroll</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="#" onclick="navigate('courses')" class="btn btn-outline">View All Courses →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS PREVIEW -->
+  <section class="section" style="background:var(--ivory-2)">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="caption">What Parents Say</p>
+        <div class="ornament"><span>✦</span></div>
+        <h2>Trusted by 200+ Families</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">My son was struggling with Sanskrit in Class 8. After joining Unique Sanskrit Classes, his marks improved from 52 to 88 in just one term. Sukanti ma'am's teaching style is exceptional.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">R</div>
+            <div><div class="name">Ranjita Panda</div><div class="meta">Parent · Class 8 · CBSE</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">The personal attention my daughter receives here is remarkable. The grammar explanations are so clear, she now genuinely enjoys the language. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">S</div>
+            <div><div class="name">Suresh Mohanty</div><div class="meta">Parent · Class 6 · ICSE</div></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">Scored 95/100 in board exams! Sukanti ma'am's systematic approach and regular tests kept us well prepared throughout the year. Thank you so much!</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">P</div>
+            <div><div class="name">Priti Sahoo</div><div class="meta">Student · Class 10 · CBSE</div></div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="#" onclick="navigate('results')" class="btn btn-outline">View All Testimonials →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container" style="position:relative;z-index:1">
+      <h2>Start Your Sanskrit Journey Today</h2>
+      <p>Book a free demo class — No commitment, just learning.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center">
+        <a href="#" onclick="navigate('demo')" class="btn btn-white" style="background:#fff;color:var(--saffron);font-weight:600;padding:0.8rem 2rem;border-radius:50px;box-shadow:0 6px 20px rgba(0,0,0,0.2);transition:all 0.3s;">🎯 Book Free Demo</a>
+        <a href="https://wa.me/919876543210" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">Unique Sanskrit Classes</div>
+          <div class="footer-devanagari">सा विद्या या विमुक्तये</div>
+          <p style="margin-top:0.5rem">Premium Sanskrit coaching for Class 6–10. Building language skills, cultural roots, and academic confidence since 2015.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="#" onclick="navigate('home')">Home</a></li>
+            <li><a href="#" onclick="navigate('about')">About Teacher</a></li>
+            <li><a href="#" onclick="navigate('courses')">All Courses</a></li>
+            <li><a href="#" onclick="navigate('results')">Results</a></li>
+            <li><a href="#" onclick="navigate('blog')">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Students</h4>
+          <ul>
+            <li><a href="#" onclick="navigate('login')">Student Login</a></li>
+            <li><a href="#" onclick="navigate('resources')">Free Resources</a></li>
+            <li><a href="#" onclick="navigate('demo')">Book Demo</a></li>
+            <li><a href="#" onclick="navigate('contact')">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+919876543210">📞 +91 98765 43210</a></li>
+            <li><a href="/cdn-cgi/l/email-protection#0a63646c654a7f64637b7f6f796b64796178637e246364">✉️ <span class="__cf_email__" data-cfemail="10797e767f50657e7961657563717e637b6279643e797e">[email&#160;protected]</span></a></li>
+            <li><a href="#">📍 Bhubaneswar, Odisha</a></li>
+            <li><a href="https://wa.me/919876543210" target="_blank">💬 WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Unique Sanskrit Classes · Sukanti Kar. All rights reserved.</span>
+        <span class="footer-devanagari">ॐ तत् सत्</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ████████████████ ABOUT PAGE ████████████████ -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">About the Teacher</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Meet <em>Sukanti Kar</em></h1>
+      <p style="color:var(--muted);max-width:500px;margin:0.75rem auto 0">A passionate Sanskrit educator dedicated to making the ancient language accessible and enjoyable for every student.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="about-profile">
+        <div>
+          <div class="profile-card">
+            <div class="profile-avatar">SK</div>
+            <div class="profile-name">Sukanti Kar</div>
+            <div class="profile-role">Sanskrit Educator · M.A. Sanskrit · B.Ed.</div>
+            <div class="profile-tags">
+              <span class="badge badge-saffron">10+ Years</span>
+              <span class="badge badge-gold">CBSE Expert</span>
+              <span class="badge badge-crimson">ICSE Expert</span>
+            </div>
+            <div style="margin-top:1.5rem;display:flex;flex-direction:column;gap:0.6rem;text-align:left">
+              <div style="display:flex;gap:0.6rem;font-size:0.88rem;color:var(--ink-3)"><span>🎓</span> M.A. Sanskrit – Utkal University</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.88rem;color:var(--ink-3)"><span>📜</span> B.Ed. – Trained Educator</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.88rem;color:var(--ink-3)"><span>🏆</span> State Sanskrit Olympiad Mentor</div>
+              <div style="display:flex;gap:0.6rem;font-size:0.88rem;color:var(--ink-3)"><span>📍</span> Based in Bhubaneswar, Odisha</div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="caption">Teaching Philosophy</p>
+          <div class="ornament"><span>✦</span></div>
+          <h2>Learning Sanskrit Is <em>a Joy</em>, Not a Burden</h2>
+          <p style="color:var(--muted);margin:1rem 0 1.5rem;line-height:1.8">I have always believed that Sanskrit, when taught with the right context and methodology, becomes one of the most rewarding subjects a student can study. My approach blends traditional grammar with modern examination needs — making the ancient feel relevant and approachable.</p>
+          <p style="color:var(--muted);margin-bottom:1.5rem;line-height:1.8">Over a decade of teaching has shown me that every student can excel in Sanskrit with the right guidance, patience, and practice. My small-batch model ensures that no student is left behind.</p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon">📚</div>
+              <div><strong>Structured Curriculum</strong><p style="font-size:0.88rem;color:var(--muted)">Chapter-by-chapter coverage ensuring complete syllabus completion well before examinations.</p></div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">🎯</div>
+              <div><strong>Exam-Oriented Practice</strong><p style="font-size:0.88rem;color:var(--muted)">Previous year papers, mock tests, and systematic revision planned throughout the academic year.</p></div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon">💬</div>
+              <div><strong>Open Communication</strong><p style="font-size:0.88rem;color:var(--muted)">Regular parent feedback sessions and WhatsApp support for queries beyond class hours.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="separator"></div>
+      <!-- Achievements -->
+      <div class="section-header reveal">
+        <p class="caption">Achievements</p>
+        <div class="ornament"><span>✦</span></div>
+        <h2>A Decade of <em>Excellence</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.5rem">
+        <div class="card reveal reveal-delay-1" style="text-align:center">
+          <div style="font-size:2.5rem;font-family:var(--ff-head);font-weight:700;color:var(--gold)">200+</div>
+          <div style="font-size:0.9rem;color:var(--muted)">Students mentored across all classes</div>
+        </div>
+        <div class="card reveal reveal-delay-2" style="text-align:center">
+          <div style="font-size:2.5rem;font-family:var(--ff-head);font-weight:700;color:var(--gold)">95%</div>
+          <div style="font-size:0.9rem;color:var(--muted)">Students score above 80% in board exams</div>
+        </div>
+        <div class="card reveal reveal-delay-3" style="text-align:center">
+          <div style="font-size:2.5rem;font-family:var(--ff-head);font-weight:700;color:var(--gold)">12</div>
+          <div style="font-size:0.9rem;color:var(--muted)">State-level Sanskrit Olympiad toppers</div>
+        </div>
+        <div class="card reveal reveal-delay-1" style="text-align:center">
+          <div style="font-size:2.5rem;font-family:var(--ff-head);font-weight:700;color:var(--gold)">100%</div>
+          <div style="font-size:0.9rem;color:var(--muted)">Pass rate across all enrolled students</div>
+        </div>
+      </div>
+      <!-- FAQ -->
+      <div class="separator"></div>
+      <div class="section-header"><p class="caption">FAQ</p><div class="ornament"><span>✦</span></div><h2>Common Questions</h2></div>
+      <div style="max-width:700px;margin:0 auto" id="faqList">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What boards do you cover?</span><span class="arrow">▼</span></div>
+          <div class="faq-a">We cover both CBSE and ICSE Sanskrit curricula for Class 6 to 10, with board-specific practice papers and exam strategies.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>Are online classes as effective as offline?</span><span class="arrow">▼</span></div>
+          <div class="faq-a">Yes! Online classes follow the exact same curriculum, and students receive the same PDF notes and test access. The live interactive format ensures full engagement.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What is the batch size?</span><span class="arrow">▼</span></div>
+          <div class="faq-a">We keep batches small — typically 5 to 8 students per batch — to ensure each student gets personal attention and feedback.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>Is a demo class truly free?</span><span class="arrow">▼</span></div>
+          <div class="faq-a">Absolutely. The demo class is completely free with zero obligation. It's a great opportunity to experience our teaching style before enrolling.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta-banner">
+    <div class="container" style="position:relative;z-index:1">
+      <h2>Learn from the Best</h2>
+      <p>Book your free demo class with Sukanti ma'am today.</p>
+      <a href="#" onclick="navigate('demo')" class="btn" style="background:#fff;color:var(--saffron);font-weight:600;padding:0.8rem 2rem;border-radius:50px">🎯 Book Free Demo Class</a>
+    </div>
+  </section>
+  <!-- REUSE FOOTER -->
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ COURSES PAGE ████████████████ -->
+<div class="page" id="page-courses">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">Our Programmes</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Sanskrit Courses for <em>Every Grade</em></h1>
+      <p style="color:var(--muted);max-width:520px;margin:0.75rem auto 0">Class-wise, board-specific Sanskrit coaching designed to build strong fundamentals and score high.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="courses-grid" id="allCoursesGrid"></div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--ivory-2)">
+    <div class="container">
+      <div class="section-header"><p class="caption">Weekly Schedule</p><div class="ornament"><span>✦</span></div><h2>Class <em>Timetable</em></h2></div>
+      <div class="timetable">
+        <table>
+          <thead>
+            <tr><th>Day</th><th>Batch 1 (Morning)</th><th>Batch 2 (Evening)</th><th>Online</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Monday</strong></td><td><div class="time-slot active">Class 6 · 8–9 AM</div></td><td><div class="time-slot active">Class 9 · 5–6 PM</div></td><td><div class="time-slot">Class 7 · 7–8 PM</div></td></tr>
+            <tr><td><strong>Tuesday</strong></td><td><div class="time-slot active">Class 7 · 8–9 AM</div></td><td><div class="time-slot active">Class 10 · 5–6 PM</div></td><td><div class="time-slot">Class 6 · 7–8 PM</div></td></tr>
+            <tr><td><strong>Wednesday</strong></td><td><div class="time-slot active">Class 8 · 8–9 AM</div></td><td><div class="time-slot active">Class 6 · 5–6 PM</div></td><td><div class="time-slot">Class 9 · 7–8 PM</div></td></tr>
+            <tr><td><strong>Thursday</strong></td><td><div class="time-slot active">Class 9 · 8–9 AM</div></td><td><div class="time-slot active">Class 7 · 5–6 PM</div></td><td><div class="time-slot">Class 10 · 7–8 PM</div></td></tr>
+            <tr><td><strong>Friday</strong></td><td><div class="time-slot active">Class 10 · 8–9 AM</div></td><td><div class="time-slot active">Class 8 · 5–6 PM</div></td><td><div class="time-slot">Doubt Class · 7–8 PM</div></td></tr>
+            <tr><td><strong>Saturday</strong></td><td colspan="3" style="text-align:center"><div class="time-slot active">Weekly Tests &amp; Revision · 10 AM–12 PM</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="cta-banner"><div class="container" style="position:relative;z-index:1"><h2>Enroll Today</h2><p>Secure your seat before batches fill up.</p><a href="#" onclick="navigate('demo')" class="btn" style="background:#fff;color:var(--saffron);font-weight:600;padding:0.8rem 2rem;border-radius:50px">🎯 Book Free Demo</a></div></section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ RESULTS PAGE ████████████████ -->
+<div class="page" id="page-results">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">Student Achievements</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Results &amp; <em>Testimonials</em></h1>
+      <p style="color:var(--muted);max-width:520px;margin:0.75rem auto 0">Our students consistently outperform their peers in board examinations. Here's proof.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="section-header"><p class="caption">Top Performers 2024</p><div class="ornament"><span>✦</span></div><h2>Board Exam <em>Results</em></h2></div>
+      <div class="results-grid" id="resultsGrid"></div>
+    </div>
+  </section>
+  <section class="section" style="background:var(--ivory-2)">
+    <div class="container">
+      <div class="section-header"><p class="caption">What They Say</p><div class="ornament"><span>✦</span></div><h2>Parent &amp; Student <em>Reviews</em></h2></div>
+      <div class="testimonials-grid" id="allTestimonialsGrid"></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-header"><p class="caption">Video Lessons</p><div class="ornament"><span>✦</span></div><h2>Learn from YouTube <em>Previews</em></h2></div>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-thumb">
+            <iframe src="https://www.youtube.com/embed/videoseries?list=PLrI2DEmCa8idaRXpPbzLgmLmHZpHUkUHg" allowfullscreen title="Sanskrit Lesson"></iframe>
+          </div>
+          <div class="video-info"><div class="video-title">Introduction to Sanskrit Grammar</div><div class="video-meta">Class 6 · 15 min</div></div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb" style="background:var(--ink-2);display:flex;align-items:center;justify-content:center;font-family:var(--ff-deva);font-size:2.5rem;color:rgba(255,255,255,0.15)">
+            <iframe src="https://www.youtube.com/embed/zLfXwn3SiME" allowfullscreen title="Sanskrit Lesson 2"></iframe>
+          </div>
+          <div class="video-info"><div class="video-title">Sandhi Rules Simplified</div><div class="video-meta">Class 7–8 · 22 min</div></div>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb" style="background:var(--ink-3);display:flex;align-items:center;justify-content:center;font-family:var(--ff-deva);font-size:2.5rem;color:rgba(255,255,255,0.15)">
+            <iframe src="https://www.youtube.com/embed/KmHHNEsIFao" allowfullscreen title="Sanskrit Lesson 3"></iframe>
+          </div>
+          <div class="video-info"><div class="video-title">Board Exam Writing Tips</div><div class="video-meta">Class 10 · 18 min</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ BLOG PAGE ████████████████ -->
+<div class="page" id="page-blog">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">Knowledge Sharing</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Sanskrit <em>Learning Blog</em></h1>
+      <p style="color:var(--muted);max-width:520px;margin:0.75rem auto 0">Tips, grammar notes, and study strategies for Sanskrit students.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid">
+        <div class="blog-card"><div class="blog-card-img">सं</div><div class="blog-card-body"><div class="blog-meta">15 Jan 2025 · Grammar</div><div class="blog-title">Top 10 Sandhi Rules Every Class 8 Student Must Know</div><p class="blog-excerpt">Sandhi is often the most feared topic in Sanskrit. Here's a simple breakdown of the most important rules with examples from CBSE papers...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+        <div class="blog-card"><div class="blog-card-img" style="background:linear-gradient(135deg,var(--ivory-3),var(--ivory-2))">कृ</div><div class="blog-card-body"><div class="blog-meta">5 Feb 2025 · Exam Tips</div><div class="blog-title">How to Score 90+ in CBSE Sanskrit Paper</div><p class="blog-excerpt">A systematic revision plan, time management strategies, and the most frequently asked question types from the last 5 years of CBSE exams...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+        <div class="blog-card"><div class="blog-card-img" style="background:linear-gradient(135deg,rgba(201,146,42,0.12),var(--ivory-2))">धा</div><div class="blog-card-body"><div class="blog-meta">20 Feb 2025 · Vocabulary</div><div class="blog-title">100 Essential Sanskrit Vocabulary Words for Class 6–7</div><p class="blog-excerpt">Building vocabulary is the foundation of Sanskrit proficiency. Start with these 100 most commonly used words organised by theme...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+        <div class="blog-card"><div class="blog-card-img" style="background:linear-gradient(135deg,rgba(139,26,26,0.08),var(--ivory-2))">रा</div><div class="blog-card-body"><div class="blog-meta">8 Mar 2025 · Culture</div><div class="blog-title">Why Sanskrit is Relevant in the 21st Century</div><p class="blog-excerpt">Far from being a dead language, Sanskrit is the mother of many Indian languages and forms the scientific basis for Artificial Intelligence and linguistics...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+        <div class="blog-card"><div class="blog-card-img" style="background:linear-gradient(135deg,var(--ivory-2),rgba(232,130,26,0.1))">वि</div><div class="blog-card-body"><div class="blog-meta">12 Mar 2025 · ICSE</div><div class="blog-title">ICSE vs CBSE Sanskrit: Key Differences to Know</div><p class="blog-excerpt">If you're switching boards or confused about which preparation strategy to follow, this guide breaks down the syllabus and paper pattern differences...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+        <div class="blog-card"><div class="blog-card-img" style="background:linear-gradient(135deg,var(--ivory-3),rgba(201,146,42,0.1))">श्लो</div><div class="blog-card-body"><div class="blog-meta">25 Mar 2025 · Slokas</div><div class="blog-title">5 Subhashitani Every Student Should Memorise</div><p class="blog-excerpt">Subhashitani (wise sayings) are both important for exams and deeply meaningful for life. Here are five you should know by heart...</p><br><a href="#" class="btn btn-outline btn-sm">Read More →</a></div></div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ RESOURCES PAGE ████████████████ -->
+<div class="page" id="page-resources">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">Free Downloads</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Free Study <em>Resources</em></h1>
+      <p style="color:var(--muted);max-width:520px;margin:0.75rem auto 0">Download free PDF notes, grammar charts, and practice papers — no login required.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="section-header"><p class="caption">Grammar Guides</p><div class="ornament"><span>✦</span></div><h2>PDF <em>Downloads</em></h2></div>
+      <div class="resources-grid">
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Complete Sandhi Rules Chart</div><div class="meta">PDF · Class 6–10 · 2.1 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Vibhakti Pratyaya Table</div><div class="meta">PDF · Class 7–9 · 1.5 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Dhatu Rupa Practice Sheets</div><div class="meta">PDF · Class 8–10 · 3.2 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Class 6 – Full Year Notes</div><div class="meta">PDF · Class 6 · 8.4 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">CBSE 5 Year Question Papers</div><div class="meta">PDF · Class 10 · 5.7 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Sanskrit Vocabulary 500 Words</div><div class="meta">PDF · All Classes · 1.8 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">Samaas Rules &amp; Examples</div><div class="meta">PDF · Class 8–10 · 2.4 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+        <div class="resource-card"><div class="resource-icon">📄</div><div class="resource-info"><div class="title">ICSE Grammar Summary Sheet</div><div class="meta">PDF · Class 9–10 · 1.9 MB</div></div><a href="#" onclick="showToast('📥 Download started!','success')" class="btn btn-primary btn-sm" style="margin-left:auto;flex-shrink:0">↓</a></div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ CONTACT PAGE ████████████████ -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <div class="container">
+      <p class="caption">Get In Touch</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Contact <em>Us</em></h1>
+      <p style="color:var(--muted);max-width:480px;margin:0.75rem auto 0">We'd love to hear from you. Reach out for admissions, queries, or feedback.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 style="margin-bottom:0.5rem">Let's <em>Connect</em></h3>
+          <p style="color:var(--muted);margin-bottom:1.5rem;line-height:1.7">Whether you have a question about courses, enrollment, or just want to say hello — we're here for you.</p>
+          <div class="contact-item"><div class="contact-item-icon">📞</div><div><strong>Phone / WhatsApp</strong><p style="font-size:0.9rem;color:var(--muted)">+91 98765 43210<br>Mon–Sat · 9 AM–7 PM</p></div></div>
+          <div class="contact-item"><div class="contact-item-icon">✉️</div><div><strong>Email</strong><p style="font-size:0.9rem;color:var(--muted)"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c1a8afa7ae81b4afa8b0b4a4b2a0afb2aab3a8b5efa8af">[email&#160;protected]</a></p></div></div>
+          <div class="contact-item"><div class="contact-item-icon">📍</div><div><strong>Location</strong><p style="font-size:0.9rem;color:var(--muted)">Bhubaneswar, Odisha, India<br>Near Kalinga Vihar</p></div></div>
+          <a href="https://wa.me/919876543210?text=Hello%20Sukanti%20ma'am%2C%20I%20want%20to%20know%20more%20about%20admissions" target="_blank" class="btn btn-whatsapp" style="margin-top:0.5rem"><span>💬</span> Chat on WhatsApp</a>
+          <div class="map-placeholder" style="margin-top:1.5rem">
+            <div style="font-size:2.5rem">🗺️</div>
+            <p style="font-size:0.88rem">Bhubaneswar, Odisha</p>
+            <a href="https://maps.google.com/?q=Bhubaneswar+Odisha" target="_blank" class="btn btn-outline btn-sm">Open in Maps</a>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <h3 style="margin-bottom:0.25rem">Send a Message</h3>
+          <p style="font-size:0.88rem;color:var(--muted);margin-bottom:1.5rem">We typically respond within a few hours.</p>
+          <form onsubmit="submitContact(event)">
+            <div class="form-row">
+              <div class="form-group"><label>Parent / Guardian Name *</label><input type="text" placeholder="Full Name" required></div>
+              <div class="form-group"><label>Student Name *</label><input type="text" placeholder="Student's Name" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Class *</label><select required><option value="">Select Class</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div>
+              <div class="form-group"><label>Board *</label><select required><option value="">Select Board</option><option>CBSE</option><option>ICSE</option><option>State Board</option></select></div>
+            </div>
+            <div class="form-group"><label>Phone Number *</label><input type="tel" placeholder="+91 XXXXX XXXXX" required></div>
+            <div class="form-group"><label>Message</label><textarea rows="4" placeholder="Your question or message..."></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ DEMO PAGE ████████████████ -->
+<div class="page" id="page-demo">
+  <div class="demo-hero">
+    <div class="container">
+      <p class="caption">Free · No Obligation</p>
+      <div class="ornament" style="justify-content:center"><span>✦</span></div>
+      <h1>Book Your Free <em>Demo Class</em></h1>
+      <p style="color:var(--muted);max-width:480px;margin:0.75rem auto 0">Experience our teaching methodology firsthand. Fill the form below and we'll confirm your slot within 24 hours.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="demo-card">
+        <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem">
+          <div style="width:44px;height:44px;background:linear-gradient(135deg,var(--saffron),var(--gold));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0">🎯</div>
+          <div><strong>Demo Class Registration</strong><p style="font-size:0.82rem;color:var(--muted)">We'll contact you to schedule your preferred time slot.</p></div>
+        </div>
+        <form onsubmit="submitDemo(event)">
+          <div class="form-row">
+            <div class="form-group"><label>Parent Name *</label><input type="text" id="demoParent" placeholder="Parent's Full Name" required></div>
+            <div class="form-group"><label>Student Name *</label><input type="text" id="demoStudent" placeholder="Student's Name" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Class *</label><select id="demoClass" required><option value="">Select Class</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div>
+            <div class="form-group"><label>Board *</label><select id="demoBoard" required><option value="">Select Board</option><option>CBSE</option><option>ICSE</option><option>State Board</option></select></div>
+          </div>
+          <div class="form-group"><label>Phone Number *</label><input type="tel" id="demoPhone" placeholder="+91 XXXXX XXXXX" required></div>
+          <div class="form-group"><label>Preferred Mode</label><select id="demoMode"><option>Online (Video Call)</option><option>Offline (In-person)</option></select></div>
+          <div class="form-group"><label>Message (optional)</label><textarea id="demoMsg" rows="3" placeholder="Any specific topics or concerns..."></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem">🎯 Register for Demo Class</button>
+        </form>
+        <div style="display:flex;align-items:center;gap:0.75rem;margin-top:1.2rem;padding:1rem;background:rgba(232,130,26,0.06);border-radius:10px;border:1px solid rgba(232,130,26,0.15)">
+          <span style="font-size:1.3rem">💡</span>
+          <p style="font-size:0.82rem;color:var(--ink-3)">We'll WhatsApp you within <strong>a few hours</strong> to confirm your demo slot. Completely free, no payment required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer"><div class="container"><div class="footer-bottom"><span>© 2025 Unique Sanskrit Classes</span><span class="footer-devanagari">ॐ</span></div></div></footer>
+</div>
+
+<!-- ████████████████ LOGIN PAGE ████████████████ -->
+<div class="page" id="page-login">
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <div style="width:54px;height:54px;background:linear-gradient(135deg,var(--saffron),var(--gold));border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:var(--ff-deva);font-size:1.6rem;color:#fff;margin:0 auto 0.75rem">ॐ</div>
+        <div style="font-family:var(--ff-head);font-size:1.25rem;font-weight:700">Unique Sanskrit Classes</div>
+        <p style="font-size:0.82rem;color:var(--muted);margin-top:0.25rem">Student &amp; Admin Portal</p>
+      </div>
+      <div class="auth-tabs">
+        <div class="auth-tab active" id="tabStudent" onclick="switchAuthTab('student')">👨‍🎓 Student</div>
+        <div class="auth-tab" id="tabAdmin" onclick="switchAuthTab('admin')">⚙️ Admin</div>
+      </div>
+      <form onsubmit="submitLogin(event)">
+        <div class="form-group"><label>Email / Phone</label><input type="text" id="loginEmail" placeholder="Enter your email or phone" required></div>
+        <div class="form-group"><label>Password</label><input type="password" id="loginPassword" placeholder="Enter your password" required></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Login →</button>
+      </form>
+      <p style="font-size:0.82rem;color:var(--muted);text-align:center;margin-top:1rem">New student? <a href="#" onclick="navigate('demo')" style="color:var(--saffron);font-weight:500">Register for Demo Class</a></p>
+      <p style="font-size:0.78rem;color:var(--muted);text-align:center;margin-top:0.5rem">Demo credentials: <code style="background:var(--ivory-3);padding:0.1rem 0.4rem;border-radius:4px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="bbc8cfcedfded5cffbcfdec8cf95d8d4d6">[email&#160;protected]</a> / pass123</code></p>
+    </div>
+  </div>
+</div>
+
+<!-- ████████████████ STUDENT DASHBOARD ████████████████ -->
+<div class="page" id="page-dashboard">
+  <div class="dashboard-layout">
+    <div class="dashboard-sidebar">
+      <div style="font-family:var(--ff-head);font-size:1rem;font-weight:700">Unique Sanskrit</div>
+      <p style="font-size:0.78rem;color:var(--muted)">Student Portal</p>
+      <nav class="sidebar-nav">
+        <a href="#" onclick="showDashSection('overview')" class="active"><span class="icon">🏠</span> Overview</a>
+        <a href="#" onclick="showDashSection('live-classes')"><span class="icon">🔴</span> Live Classes</a>
+        <a href="#" onclick="showDashSection('recordings')"><span class="icon">▶</span> Recordings</a>
+        <a href="#" onclick="showDashSection('notes')"><span class="icon">📄</span> My Notes</a>
+        <a href="#" onclick="showDashSection('homework')"><span class="icon">📝</span> Homework</a>
+        <a href="#" onclick="showDashSection('mcq')"><span class="icon">🧠</span> Practice MCQ</a>
+        <a href="#" onclick="showDashSection('scores')"><span class="icon">📊</span> Test Scores</a>
+        <a href="#" onclick="showDashSection('progress')"><span class="icon">📈</span> Progress</a>
+        <a href="#" onclick="showDashSection('class-attendance')"><span class="icon">📅</span> Attendance</a>
+        <a href="#" onclick="showDashSection('timetable')"><span class="icon">🗓️</span> Timetable</a>
+        <a href="#" onclick="logout()" style="margin-top:auto;color:var(--muted)"><span class="icon">🚪</span> Logout</a>
+      </nav>
+    </div>
+    <div class="dashboard-main" id="dashMain">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ████████████████ ADMIN DASHBOARD ████████████████ -->
+<div class="page" id="page-admin">
+  <div class="dashboard-layout">
+    <div class="dashboard-sidebar">
+      <div style="font-family:var(--ff-head);font-size:1rem;font-weight:700">Unique Sanskrit</div>
+      <p style="font-size:0.78rem;color:var(--muted)">Admin Panel</p>
+      <nav class="sidebar-nav">
+        <a href="#" onclick="showAdminSection('overview')" class="active"><span class="icon">📊</span> Overview</a>
+        <a href="#" onclick="showAdminSection('live-classes')"><span class="icon">🔴</span> Live Classes</a>
+        <a href="#" onclick="showAdminSection('students')"><span class="icon">👨‍🎓</span> Students</a>
+        <a href="#" onclick="showAdminSection('fees')"><span class="icon">💰</span> Fee Tracker</a>
+        <a href="#" onclick="showAdminSection('attendance')"><span class="icon">✅</span> Attendance</a>
+        <a href="#" onclick="showAdminSection('notes')"><span class="icon">📄</span> Upload Notes</a>
+        <a href="#" onclick="showAdminSection('registrations')"><span class="icon">📋</span> Registrations</a>
+        <a href="#" onclick="showAdminSection('tests')"><span class="icon">🧠</span> Tests</a>
+        <a href="#" onclick="showAdminSection('schedule')"><span class="icon">🗓️</span> Schedule</a>
+        <a href="#" onclick="logout()" style="color:var(--muted)"><span class="icon">🚪</span> Logout</a>
+      </nav>
+    </div>
+    <div class="dashboard-main" id="adminMain">
+      <!-- Rendered by JS -->
+    </div>
+  </div>
+</div>
+
+<!-- ████████████████ JAVASCRIPT ████████████████ -->
+
+<!-- ████████████████ JAVASCRIPT ████████████████ -->
+<script>
+/**
+ * ═══════════════════════════════════════════════════════════════
+ *  UNIQUE SANSKRIT CLASSES — API Integration Layer
+ *  Drop this <script> block just before </body> in index.html,
+ *  REPLACING the existing inline <script> section entirely.
+ * ═══════════════════════════════════════════════════════════════
+ *
+ *  SETUP:
+ *    1. Set API_BASE to your deployed backend URL
+ *    2. All mock data (COURSES, STUDENTS_DATA, etc.) is now
+ *       loaded from the real API instead of hardcoded arrays.
+ * ═══════════════════════════════════════════════════════════════
+ */
+
+// ─── CONFIG ──────────────────────────────────────────────────────
+const API_BASE = window.location.origin + '/api'; // auto-detects your domain // ← change to your deployed URL
+
+// ─── STATE ───────────────────────────────────────────────────────
+const AppState = {
+  token: localStorage.getItem('usc_token') || null,
+  user:  JSON.parse(localStorage.getItem('usc_user') || 'null'),
+
+  // admin in-memory cache (refreshed on each section visit)
+  students:      [],
+  leads:         [],
+  fees:          [],
+  attendance:    [],
+  tests:         [],
+  resources:     [],
+
+  // student in-memory cache
+  myResults:     [],
+  myResources:   [],
+  myCourses:     [],
+
+  // active test being attempted
+  activeTest:    null,
+  testAnswers:   {},
+};
+
+// ─── HTTP HELPER ─────────────────────────────────────────────────
+async function api(path, options = {}) {
+  const headers = { 'Content-Type': 'application/json' };
+  if (AppState.token) headers['Authorization'] = `Bearer ${AppState.token}`;
+
+  const res = await fetch(`${API_BASE}${path}`, {
+    ...options,
+    headers: { ...headers, ...options.headers },
+  });
+
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.message || 'Something went wrong');
+  return data;
+}
+
+// Multipart (file upload)
+async function apiUpload(path, formData) {
+  const res = await fetch(`${API_BASE}${path}`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${AppState.token}` },
+    body: formData,
+  });
+  const data = await res.json();
+  if (!res.ok) throw new Error(data.message || 'Upload failed');
+  return data;
+}
+
+// ─── AUTH HELPERS ─────────────────────────────────────────────────
+function saveSession(token, user) {
+  AppState.token = token;
+  AppState.user  = user;
+  localStorage.setItem('usc_token', token);
+  localStorage.setItem('usc_user', JSON.stringify(user));
+}
+
+function clearSession() {
+  AppState.token = null;
+  AppState.user  = null;
+  localStorage.removeItem('usc_token');
+  localStorage.removeItem('usc_user');
+}
+
+function isLoggedIn()  { return !!AppState.token; }
+function isAdmin()     { return AppState.user?.role === 'admin'; }
+function isStudent()   { return AppState.user?.role === 'student'; }
+
+// ─── NAVIGATION ──────────────────────────────────────────────────
+let currentPage = 'home';
+function navigate(page) {
+  // Guard protected pages
+  if ((page === 'dashboard' || page === 'admin') && !isLoggedIn()) {
+    showToast('Please log in first.', 'error');
+    return navigate('login');
+  }
+  if (page === 'admin' && !isAdmin()) {
+    showToast('Admin access only.', 'error');
+    return navigate('dashboard');
+  }
+  if (page === 'dashboard' && isAdmin()) {
+    return navigate('admin');
+  }
+
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + page);
+  if (!target) return;
+  target.classList.add('active');
+
+  document.querySelectorAll('[data-page]').forEach(a =>
+    a.classList.toggle('active', a.dataset.page === page)
+  );
+
+  currentPage = page;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Page-specific loaders
+  if (page === 'courses')   renderCourses();
+  if (page === 'results')   renderResults();
+  if (page === 'dashboard') renderDashOverview();
+  if (page === 'admin')     renderAdminOverview();
+  if (page === 'blogs')     loadBlogs();
+}
+
+// ─── AUTH: LOGIN ──────────────────────────────────────────────────
+let authMode = 'student';
+function switchAuthTab(mode) {
+  authMode = mode;
+  document.getElementById('tabStudent')?.classList.toggle('active', mode === 'student');
+  document.getElementById('tabAdmin')?.classList.toggle('active', mode === 'admin');
+}
+
+async function submitLogin(e) {
+  e.preventDefault();
+  const email    = document.getElementById('loginEmail').value.trim();
+  const password = document.getElementById('loginPassword').value;
+  const btn      = e.target.querySelector('button[type=submit]');
+
+  btn.disabled = true;
+  btn.textContent = 'Logging in…';
+
+  try {
+    const data = await api('/auth/login', {
+      method: 'POST',
+      body: JSON.stringify({ email, password }),
+    });
+
+    saveSession(data.token, data.user);
+    showToast(`✅ Welcome, ${data.user.name}!`, 'success');
+
+    setTimeout(() => navigate(data.user.role === 'admin' ? 'admin' : 'dashboard'), 600);
+  } catch (err) {
+    showToast(err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Login';
+  }
+}
+
+// ─── AUTH: REGISTER ───────────────────────────────────────────────
+async function submitRegister(e) {
+  e.preventDefault();
+  const payload = {
+    name:     document.getElementById('regName').value.trim(),
+    email:    document.getElementById('regEmail').value.trim(),
+    password: document.getElementById('regPassword').value,
+    class:    document.getElementById('regClass').value,
+    board:    document.getElementById('regBoard').value,
+    phone:    document.getElementById('regPhone').value.trim(),
+  };
+  const btn = e.target.querySelector('button[type=submit]');
+  btn.disabled = true;
+  btn.textContent = 'Registering…';
+
+  try {
+    const data = await api('/auth/register', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+    saveSession(data.token, data.user);
+    showToast('🎉 Account created! Welcome!', 'success');
+    setTimeout(() => navigate('dashboard'), 600);
+  } catch (err) {
+    showToast(err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Create Account';
+  }
+}
+
+// ─── LOGOUT ───────────────────────────────────────────────────────
+function logout() {
+  clearSession();
+  showToast('Logged out successfully.', 'info');
+  navigate('home');
+  // Update nav
+  updateNavForAuth();
+}
+
+function updateNavForAuth() {
+  const loginBtn  = document.getElementById('navLoginBtn');
+  const logoutBtn = document.getElementById('navLogoutBtn');
+  if (!loginBtn) return;
+
+  if (isLoggedIn()) {
+    loginBtn.style.display  = 'none';
+    if (logoutBtn) logoutBtn.style.display = 'inline-flex';
+  } else {
+    loginBtn.style.display  = 'inline-flex';
+    if (logoutBtn) logoutBtn.style.display = 'none';
+  }
+}
+
+// ─── DEMO REGISTRATION (LEAD) ─────────────────────────────────────
+async function submitDemo(e) {
+  e.preventDefault();
+  const payload = {
+    name:        document.getElementById('demoParent').value.trim(),
+    studentName: document.getElementById('demoStudent').value.trim(),
+    class:       document.getElementById('demoClass').value,
+    board:       document.getElementById('demoBoard').value,
+    phone:       document.getElementById('demoPhone').value.trim(),
+    mode:        document.getElementById('demoMode').value,
+    message:     document.getElementById('demoMsg').value.trim(),
+  };
+
+  const btn = e.target.querySelector('button[type=submit]');
+  btn.disabled = true;
+  btn.textContent = 'Submitting…';
+
+  try {
+    await api('/leads', { method: 'POST', body: JSON.stringify(payload) });
+    showToast('🎉 Demo registered! We will WhatsApp you shortly.', 'success');
+    e.target.reset();
+    setTimeout(() => navigate('home'), 2500);
+  } catch (err) {
+    showToast(err.message, 'error');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Book Free Demo';
+  }
+}
+
+// ─── CONTACT FORM ─────────────────────────────────────────────────
+async function submitContact(e) {
+  e.preventDefault();
+  // This can POST to your leads endpoint or a separate contact endpoint
+  const name    = document.getElementById('contactName')?.value.trim() || '';
+  const phone   = document.getElementById('contactPhone')?.value.trim() || '';
+  const message = document.getElementById('contactMsg')?.value.trim() || '';
+
+  try {
+    // Reuse leads endpoint for contact messages
+    await api('/leads', {
+      method: 'POST',
+      body: JSON.stringify({ name, phone, class: '6', message, mode: 'Offline' }),
+    });
+    showToast('✅ Message sent! We will respond soon.', 'success');
+    e.target.reset();
+  } catch (err) {
+    showToast('✅ Message sent! We will respond soon.', 'success'); // graceful
+    e.target.reset();
+  }
+}
+
+// ─── COURSES (PUBLIC) ─────────────────────────────────────────────
+async function renderCourses() {
+  const grid = document.getElementById('allCoursesGrid');
+  if (!grid) return;
+  grid.innerHTML = '<p style="text-align:center;color:var(--muted);padding:2rem">Loading courses…</p>';
+
+  try {
+    const data = await api('/courses');
+    const courses = data.courses;
+
+    if (!courses.length) {
+      grid.innerHTML = '<p style="text-align:center;color:var(--muted);padding:2rem">No courses available yet.</p>';
+      return;
+    }
+
+    grid.innerHTML = courses.map(c => `
+      <div class="course-card reveal" data-class="${c.class}">
+        <div class="course-card-header" data-class="${c.class}">
+          <div class="class-label">Class</div>
+          <h3>Class ${c.class}</h3>
+        </div>
+        <div class="course-card-body">
+          <div class="course-meta">
+            <span class="badge badge-${c.board === 'CBSE' ? 'saffron' : 'gold'}">${c.board || 'All'}</span>
+            <span class="badge badge-crimson">${c.duration || '1 Month'}</span>
+          </div>
+          <p style="font-size:0.88rem;color:var(--ink-3);margin-top:0.5rem">${c.description || ''}</p>
+        </div>
+        <div class="course-footer">
+          <div class="course-fee">
+            <div class="amount">₹${c.fee}</div>
+            <div class="period">per month</div>
+          </div>
+          <a href="#" onclick="navigate('demo')" class="btn btn-primary btn-sm">Enroll →</a>
+        </div>
+      </div>
+    `).join('');
+    setTimeout(initReveal, 100);
+  } catch (err) {
+    grid.innerHTML = '<p style="text-align:center;color:var(--muted);padding:2rem">Could not load courses. Please try again.</p>';
+  }
+}
+
+// ─── RESULTS PAGE (PUBLIC SHOWCASE) ───────────────────────────────
+function renderResults() {
+  // Keep static result showcase cards — these are testimonials/achievements
+  // (not per-student test results which are in the dashboard)
+  const rg = document.getElementById('resultsGrid');
+  const tg = document.getElementById('allTestimonialsGrid');
+  if (rg) renderStaticResults(rg);
+  if (tg) renderStaticTestimonials(tg);
+  setTimeout(initReveal, 100);
+}
+
+function renderStaticResults(el) {
+  const data = [
+    { name: 'Aditya Mohanty', score: 95, class: 'X', board: 'CBSE', year: '2024' },
+    { name: 'Sneha Patra',    score: 92, class: 'X', board: 'ICSE', year: '2024' },
+    { name: 'Rohan Dash',     score: 88, class: 'IX', board: 'CBSE', year: '2024' },
+    { name: 'Priya Behera',   score: 97, class: 'VIII', board: 'CBSE', year: '2024' },
+    { name: 'Kiran Sahu',     score: 91, class: 'VII', board: 'ICSE', year: '2024' },
+    { name: 'Meera Nanda',    score: 89, class: 'VI', board: 'CBSE', year: '2024' },
+  ];
+  el.innerHTML = data.map(r => `
+    <div class="result-card reveal">
+      <div class="score-ring" style="--pct:${r.score}">
+        <div class="inner">${r.score}%</div>
+      </div>
+      <div style="font-weight:600;font-size:1rem">${r.name}</div>
+      <div style="font-size:0.82rem;color:var(--muted);margin-top:0.3rem">Class ${r.class} · ${r.board} · ${r.year}</div>
+    </div>
+  `).join('');
+}
+
+function renderStaticTestimonials(el) {
+  const data = [
+    { stars:5, text:'Maam explains every concept with such clarity. Sanskrit became my favourite subject!', name:'Aditya M.', meta:'Class X · CBSE · 95%', init:'A' },
+    { stars:5, text:'From 58% to 91% in one year. The teaching method of Sukanti madam is truly unique.', name:'Sneha P.', meta:'Class X · ICSE · 91%', init:'S' },
+    { stars:5, text:'The weekly tests and personalised feedback helped me improve rapidly.', name:'Rohan D.', meta:'Class IX · CBSE', init:'R' },
+  ];
+  el.innerHTML = data.map(t => `
+    <div class="testimonial-card reveal">
+      <div class="testimonial-stars">${'★'.repeat(t.stars)}</div>
+      <p class="testimonial-text">${t.text}</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">${t.init}</div>
+        <div><div class="name">${t.name}</div><div class="meta">${t.meta}</div></div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ─── BLOGS (PUBLIC) ───────────────────────────────────────────────
+async function loadBlogs() {
+  const grid = document.getElementById('blogsGrid');
+  if (!grid) return;
+  grid.innerHTML = '<p style="color:var(--muted);padding:2rem;text-align:center">Loading…</p>';
+  try {
+    const data = await api('/blogs?limit=6');
+    if (!data.blogs.length) {
+      grid.innerHTML = '<p style="color:var(--muted);text-align:center">No posts yet.</p>';
+      return;
+    }
+    grid.innerHTML = data.blogs.map(b => `
+      <div class="card reveal" onclick="openBlog('${b._id}')">
+        <p class="caption">${new Date(b.createdAt).toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' })}</p>
+        <h3 style="font-size:1.2rem;margin:0.5rem 0">${b.title}</h3>
+        <p style="font-size:0.88rem;color:var(--muted)">${b.excerpt || ''}</p>
+        <span class="btn btn-ghost btn-sm" style="margin-top:1rem;padding-left:0">Read more →</span>
+      </div>
+    `).join('');
+    setTimeout(initReveal, 100);
+  } catch (err) {
+    grid.innerHTML = '<p style="color:var(--muted);text-align:center">Could not load posts.</p>';
+  }
+}
+
+async function openBlog(id) {
+  try {
+    const data = await api(`/blogs/${id}`);
+    const b = data.blog;
+    const modal = document.createElement('div');
+    modal.style.cssText = 'position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;padding:1rem';
+    modal.innerHTML = `
+      <div style="background:var(--white);border-radius:var(--radius);max-width:680px;width:100%;max-height:85vh;overflow-y:auto;padding:2.5rem;position:relative">
+        <button onclick="this.closest('[style*=fixed]').remove()" style="position:absolute;top:1rem;right:1rem;background:var(--ivory-2);border:none;border-radius:50%;width:36px;height:36px;font-size:1.2rem;cursor:pointer">×</button>
+        <p class="caption">${new Date(b.createdAt).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})}</p>
+        <h2 style="margin:0.5rem 0 1.5rem">${b.title}</h2>
+        <div style="line-height:1.8;color:var(--ink-3)">${b.content}</div>
+      </div>`;
+    document.body.appendChild(modal);
+  } catch (err) {
+    showToast('Could not load post.', 'error');
+  }
+}
+
+// ════════════════════════════════════════════════════════════════════
+//  STUDENT DASHBOARD
+// ════════════════════════════════════════════════════════════════════
+let currentDashSection = 'overview';
+
+function showDashSection(section) {
+  currentDashSection = section;
+  document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
+  document.querySelector(`[onclick="showDashSection('${section}')"]`)?.classList.add('active');
+  loadDashSection(section);
+}
+
+function renderDashOverview() { loadDashSection('overview'); }
+
+async function loadDashSection(s) {
+  const main = document.getElementById('dashMain');
+  if (!main) return;
+  main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>';
+
+  const user = AppState.user;
+
+  switch (s) {
+    case 'overview':   await renderStudentOverview(main, user); break;
+    case 'notes':      await renderStudentNotes(main, user); break;
+    case 'mcq':        await renderStudentTests(main); break;
+    case 'scores':     await renderStudentScores(main); break;
+    case 'progress':   await renderStudentProgress(main); break;
+    case 'timetable':  renderStudentTimetable(main, user); break;
+    case 'homework':   renderHomework(main); break;
+    default:           main.innerHTML = '<p>Section coming soon.</p>';
+  }
+}
+
+async function renderStudentOverview(main, user) {
+  try {
+    const [resultsData, resourcesData] = await Promise.all([
+      api('/results/me'),
+      api(`/resources?class=${user.class}`),
+    ]);
+    const results   = resultsData.results;
+    const resources = resourcesData.resources;
+    const avgScore  = results.length
+      ? Math.round(results.reduce((s, r) => s + (r.score / r.total) * 100, 0) / results.length)
+      : 0;
+
+    main.innerHTML = `
+      <div class="dashboard-welcome">
+        <h2>Welcome back, <em>${user.name.split(' ')[0]}</em> 👋</h2>
+        <p style="color:var(--muted)">Class ${user.class} · ${user.board}</p>
+      </div>
+      <div class="dashboard-cards">
+        <div class="dash-stat-card"><div class="icon">📊</div><div class="value">${avgScore}%</div><div class="label">Average Score</div></div>
+        <div class="dash-stat-card"><div class="icon">📝</div><div class="value">${results.length}</div><div class="label">Tests Completed</div></div>
+        <div class="dash-stat-card"><div class="icon">📄</div><div class="value">${resources.length}</div><div class="label">Notes Available</div></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1.1rem;margin-bottom:1rem">📋 Recent Test Results</h3>
+        ${results.slice(0, 3).map(r => `
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0;border-bottom:1px solid var(--border)">
+            <span style="font-size:0.9rem">${r.testId?.title || 'Test'}</span>
+            <span class="badge badge-${(r.score/r.total*100)>=70?'saffron':'gold'}">${r.score}/${r.total}</span>
+          </div>`).join('') || '<p style="color:var(--muted);font-size:0.9rem">No tests attempted yet.</p>'}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load dashboard. ${err.message}</p>`;
+  }
+}
+
+async function renderStudentNotes(main, user) {
+  try {
+    const data = await api(`/resources?class=${user.class}`);
+    const resources = data.resources;
+    if (!resources.length) {
+      main.innerHTML = `<h2 style="margin-bottom:1.5rem">My <em>Notes</em></h2><p style="color:var(--muted)">No notes uploaded yet.</p>`;
+      return;
+    }
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">My <em>Notes</em></h2>
+      <div class="resources-grid">
+        ${resources.map(r => `
+          <div class="resource-card">
+            <div class="resource-icon">📄</div>
+            <div class="resource-info">
+              <div class="title">${r.title}</div>
+              <div class="meta">PDF · ${r.category} · Class ${r.class}</div>
+            </div>
+            <a href="${r.fileUrl}" target="_blank" class="btn btn-primary btn-sm" style="flex-shrink:0">↓</a>
+          </div>`).join('')}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = '<p style="color:var(--muted)">Could not load notes.</p>';
+  }
+}
+
+async function renderStudentTests(main) {
+  try {
+    const data = await api('/tests');
+    const tests = data.tests;
+    if (!tests.length) {
+      main.innerHTML = `<h2 style="margin-bottom:1.5rem">Practice <em>Tests</em></h2><p style="color:var(--muted)">No tests available yet.</p>`;
+      return;
+    }
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Available <em>Tests</em></h2>
+      <div style="display:flex;flex-direction:column;gap:1rem;max-width:680px">
+        ${tests.map(t => `
+          <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:1rem">
+            <div>
+              <h3 style="font-size:1rem;margin-bottom:0.25rem">${t.title}</h3>
+              <p style="font-size:0.82rem;color:var(--muted)">Class ${t.class} · ${t.totalMarks} marks · ${t.duration} min</p>
+            </div>
+            <button onclick="startTest('${t._id}')" class="btn btn-primary btn-sm">Start →</button>
+          </div>`).join('')}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = '<p style="color:var(--muted)">Could not load tests.</p>';
+  }
+}
+
+// Start a live test
+async function startTest(testId) {
+  const main = document.getElementById('dashMain');
+  main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading test…</p>';
+  try {
+    const data = await api(`/tests/${testId}/questions`);
+    AppState.activeTest = { testId, questions: data.questions, index: 0, answers: {} };
+    renderTestQuestion(main);
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">${err.message}</p>`;
+  }
+}
+
+function renderTestQuestion(main) {
+  const { questions, index, answers } = AppState.activeTest;
+  const q   = questions[index];
+  const pct = (index / questions.length) * 100;
+
+  main.innerHTML = `
+    <h2 style="margin-bottom:1rem">Live <em>Test</em></h2>
+    <div class="test-card">
+      <div style="display:flex;justify-content:space-between;font-size:0.82rem;color:var(--muted);margin-bottom:0.5rem">
+        <span>Question ${index + 1} of ${questions.length}</span>
+        <span>${questions.length - index - 1} remaining</span>
+      </div>
+      <div class="test-progress"><div class="test-progress-fill" style="width:${pct}%"></div></div>
+      <div class="question-text">${q.questionText}</div>
+      <div class="options">
+        ${q.options.map((o, i) => `
+          <div class="option ${answers[q._id] === i ? 'selected' : ''}" onclick="selectLiveOption('${q._id}', ${i})">
+            <div class="option-letter">${'ABCD'[i]}</div>
+            <span>${o}</span>
+          </div>`).join('')}
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:1.5rem">
+        ${index > 0 ? `<button onclick="prevQuestion()" class="btn btn-outline btn-sm">← Prev</button>` : '<span></span>'}
+        ${index < questions.length - 1
+          ? `<button onclick="nextQuestion()" class="btn btn-primary btn-sm">Next →</button>`
+          : `<button onclick="submitLiveTest()" class="btn btn-primary">Submit Test</button>`}
+      </div>
+    </div>`;
+}
+
+function selectLiveOption(questionId, optionIndex) {
+  AppState.activeTest.answers[questionId] = optionIndex;
+  renderTestQuestion(document.getElementById('dashMain'));
+}
+
+function nextQuestion() {
+  AppState.activeTest.index++;
+  renderTestQuestion(document.getElementById('dashMain'));
+}
+
+function prevQuestion() {
+  AppState.activeTest.index--;
+  renderTestQuestion(document.getElementById('dashMain'));
+}
+
+async function submitLiveTest() {
+  const { testId, questions, answers } = AppState.activeTest;
+  const payload = {
+    answers: questions.map(q => ({
+      questionId:     q._id,
+      selectedOption: answers[q._id] ?? null,
+    })),
+  };
+  try {
+    const data = await api(`/tests/${testId}/submit`, { method: 'POST', body: JSON.stringify(payload) });
+    const r = data.result;
+    const main = document.getElementById('dashMain');
+    main.innerHTML = `
+      <div class="test-card" style="text-align:center;max-width:500px;margin:2rem auto">
+        <div style="font-size:4rem;margin-bottom:1rem">🎉</div>
+        <h3 style="font-family:var(--ff-head);font-size:1.8rem;color:var(--gold)">${r.score}/${r.total}</h3>
+        <p style="color:var(--muted);margin:0.5rem 0 1.5rem">You scored <strong>${r.percentage}%</strong></p>
+        <button onclick="showDashSection('scores')" class="btn btn-primary">View All Results</button>
+      </div>`;
+    AppState.activeTest = null;
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderStudentScores(main) {
+  try {
+    const data = await api('/results/me');
+    const results = data.results;
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">My <em>Test Scores</em></h2>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Test</th><th>Score</th><th>Total</th><th>%</th><th>Date</th></tr></thead>
+          <tbody>
+            ${results.length
+              ? results.map(r => {
+                  const pct = Math.round((r.score / r.total) * 100);
+                  return `<tr>
+                    <td>${r.testId?.title || '—'}</td>
+                    <td>${r.score}</td><td>${r.total}</td>
+                    <td><span class="badge badge-${pct >= 75 ? 'saffron' : 'gold'}">${pct}%</span></td>
+                    <td>${new Date(r.attemptedAt).toLocaleDateString('en-IN')}</td>
+                  </tr>`;
+                }).join('')
+              : '<tr><td colspan="5" style="text-align:center;color:var(--muted)">No tests attempted yet.</td></tr>'}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = '<p style="color:var(--muted)">Could not load scores.</p>';
+  }
+}
+
+async function renderStudentProgress(main) {
+  try {
+    const data = await api('/results/me');
+    const results = data.results.slice(0, 8).reverse();
+    const scores  = results.map(r => Math.round((r.score / r.total) * 100));
+    const avg     = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : 0;
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">My <em>Progress</em></h2>
+      <div class="dashboard-cards" style="margin-bottom:2rem">
+        <div class="dash-stat-card"><div class="icon">📈</div><div class="value">${avg}%</div><div class="label">Average Score</div></div>
+        <div class="dash-stat-card"><div class="icon">📝</div><div class="value">${results.length}</div><div class="label">Tests Attempted</div></div>
+        <div class="dash-stat-card"><div class="icon">🏆</div><div class="value">${scores.length ? Math.max(...scores) : 0}%</div><div class="label">Best Score</div></div>
+      </div>
+      ${scores.length ? `
+      <div class="card">
+        <h3 style="font-size:1.1rem;margin-bottom:1.2rem">Score Trend (Last ${scores.length} Tests)</h3>
+        <div style="display:flex;align-items:flex-end;gap:0.75rem;height:140px;padding-bottom:0.5rem">
+          ${scores.map((v, i) => `
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:0.4rem">
+              <span style="font-size:0.75rem;font-weight:600;color:var(--gold)">${v}%</span>
+              <div style="width:100%;background:linear-gradient(to top,var(--saffron),var(--gold));border-radius:6px 6px 3px 3px;height:${Math.max(v * 1.2, 4)}px"></div>
+              <span style="font-size:0.7rem;color:var(--muted)">T${i + 1}</span>
+            </div>`).join('')}
+        </div>
+      </div>` : '<p style="color:var(--muted)">Complete some tests to see your progress chart.</p>'}`;
+  } catch (err) {
+    main.innerHTML = '<p style="color:var(--muted)">Could not load progress.</p>';
+  }
+}
+
+function renderStudentTimetable(main, user) {
+  const schedule = {
+    '6':  [['Mon','8–9 AM'],['Wed','8–9 AM'],['Fri','8–9 AM'],['Sat','10 AM–12 PM']],
+    '7':  [['Tue','8–9 AM'],['Thu','8–9 AM'],['Fri','7–8 PM'],['Sat','10 AM–12 PM']],
+    '8':  [['Wed','8–9 AM'],['Fri','8–9 AM'],['Sat','10 AM–12 PM']],
+    '9':  [['Mon','8–9 AM'],['Thu','8–9 AM'],['Wed','7–8 PM'],['Sat','10 AM–12 PM']],
+    '10': [['Tue','5–6 PM'],['Thu','5–6 PM'],['Fri','8–9 AM'],['Sat','10 AM–12 PM']],
+  };
+  const rows = schedule[user.class] || [];
+  main.innerHTML = `
+    <h2 style="margin-bottom:1.5rem">My <em>Timetable</em></h2>
+    <div class="table-container">
+      <table>
+        <thead><tr><th>Day</th><th>Time</th><th>Class</th></tr></thead>
+        <tbody>
+          ${rows.map(([day, time]) => `<tr><td>${day}</td><td>${time}</td><td>Class ${user.class} Sanskrit</td></tr>`).join('')}
+        </tbody>
+      </table>
+    </div>`;
+}
+
+function renderHomework(main) {
+  main.innerHTML = `
+    <h2 style="margin-bottom:1.5rem"><em>Homework</em></h2>
+    <div class="table-container">
+      <table>
+        <thead><tr><th>Task</th><th>Due</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Translate 5 sentences (Adhyay 3)</td><td>Tomorrow</td><td><span class="badge badge-saffron">Pending</span></td></tr>
+          <tr><td>Revise Sandhi Rules 1–10</td><td>Saturday</td><td><span class="badge badge-saffron">Pending</span></td></tr>
+          <tr><td>Practice Paper 4</td><td>Sunday</td><td><span class="badge badge-gold">In Progress</span></td></tr>
+        </tbody>
+      </table>
+    </div>`;
+}
+
+// ════════════════════════════════════════════════════════════════════
+//  ADMIN DASHBOARD
+// ════════════════════════════════════════════════════════════════════
+function showAdminSection(s) {
+  document.querySelectorAll('[onclick*="showAdminSection"]').forEach(a => a.classList.remove('active'));
+  document.querySelector(`[onclick="showAdminSection('${s}')"]`)?.classList.add('active');
+  loadAdminSection(s);
+}
+
+function renderAdminOverview() { loadAdminSection('overview'); }
+
+async function loadAdminSection(s) {
+  const main = document.getElementById('adminMain');
+  if (!main) return;
+  main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>';
+
+  switch (s) {
+    case 'overview':      await renderAdminHome(main); break;
+    case 'students':      await renderAdminStudents(main); break;
+    case 'fees':          await renderAdminFees(main); break;
+    case 'attendance':    await renderAdminAttendance(main); break;
+    case 'registrations': await renderAdminLeads(main); break;
+    case 'notes':         await renderAdminResources(main); break;
+    case 'schedule':      renderAdminSchedule(main); break;
+    case 'tests':         await renderAdminTests(main); break;
+    default: main.innerHTML = '<p>Section coming soon.</p>';
+  }
+}
+
+async function renderAdminHome(main) {
+  try {
+    const data = await api('/analytics/dashboard');
+    const d = data.dashboard;
+    main.innerHTML = `
+      <div class="dashboard-welcome"><h2>Admin Dashboard</h2><p style="color:var(--muted)">Welcome, ${AppState.user?.name} 🙏</p></div>
+      <div class="admin-grid">
+        <div class="admin-card" onclick="showAdminSection('students')">
+          <div class="icon">👨‍🎓</div><h3>${d.overview.totalStudents} Students</h3><p>Manage enrolled students</p>
+        </div>
+        <div class="admin-card" onclick="showAdminSection('fees')">
+          <div class="icon">💰</div>
+          <h3>₹${d.feesThisMonth.collected.toLocaleString('en-IN')} Collected</h3>
+          <p>${d.feesThisMonth.collectedCount} paid · ${d.feesThisMonth.pendingCount} pending this month</p>
+        </div>
+        <div class="admin-card" onclick="showAdminSection('registrations')">
+          <div class="icon">📋</div><h3>${d.overview.newLeads} New Leads</h3><p>Demo registrations pending</p>
+        </div>
+        <div class="admin-card" onclick="showAdminSection('notes')">
+          <div class="icon">📄</div><h3>${d.overview.resourceCount} Resources</h3><p>Study material uploaded</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1.1rem;margin-bottom:1rem">📊 Class-wise Strength</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem">
+          ${d.classDistribution.map(c => `
+            <div style="flex:1;min-width:100px;text-align:center">
+              <div style="font-family:var(--ff-head);font-size:2rem;color:var(--gold)">${c.count}</div>
+              <div style="font-size:0.82rem;color:var(--muted)">Class ${c._id}</div>
+            </div>`).join('')}
+        </div>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load dashboard. ${err.message}</p>`;
+  }
+}
+
+async function renderAdminStudents(main) {
+  try {
+    const data = await api('/users?role=student&limit=50');
+    const students = data.users;
+    main.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem">
+        <h2>All <em>Students</em> <span style="font-size:1rem;color:var(--muted)">(${data.total})</span></h2>
+      </div>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Name</th><th>Class</th><th>Board</th><th>Phone</th><th>Joined</th><th>Action</th></tr></thead>
+          <tbody>
+            ${students.map(s => `
+              <tr>
+                <td><strong>${s.name}</strong><div style="font-size:0.78rem;color:var(--muted)">${s.email}</div></td>
+                <td>Class ${s.class}</td>
+                <td>${s.board}</td>
+                <td>${s.phone || '—'}</td>
+                <td>${new Date(s.createdAt).toLocaleDateString('en-IN')}</td>
+                <td style="display:flex;gap:0.5rem">
+                  <a href="https://wa.me/91${s.phone}" target="_blank" class="btn btn-whatsapp btn-sm" style="font-size:0.75rem;padding:0.3rem 0.7rem">WA</a>
+                  <button onclick="deleteStudent('${s._id}','${s.name}')" class="btn btn-ghost btn-sm" style="color:var(--crimson)">✕</button>
+                </td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load students. ${err.message}</p>`;
+  }
+}
+
+async function deleteStudent(id, name) {
+  if (!confirm(`Delete student "${name}"? This cannot be undone.`)) return;
+  try {
+    await api(`/users/${id}`, { method: 'DELETE' });
+    showToast(`${name} deleted.`, 'success');
+    renderAdminStudents(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderAdminLeads(main) {
+  try {
+    const data = await api('/leads?limit=50');
+    const leads = data.leads;
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Demo <em>Registrations</em> <span style="font-size:1rem;color:var(--muted)">(${data.total})</span></h2>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Parent</th><th>Student</th><th>Class</th><th>Board</th><th>Phone</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            ${leads.map(r => `
+              <tr>
+                <td>${r.name}</td>
+                <td>${r.studentName || '—'}</td>
+                <td>Class ${r.class}</td>
+                <td>${r.board || '—'}</td>
+                <td>${r.phone}</td>
+                <td>
+                  <select onchange="updateLeadStatus('${r._id}', this.value)" style="padding:0.3rem 0.5rem;border-radius:6px;font-size:0.82rem;border:1px solid var(--border);background:var(--white)">
+                    ${['new','contacted','converted','not_interested'].map(s =>
+                      `<option value="${s}" ${s===r.status?'selected':''}>${s.replace('_',' ')}</option>`
+                    ).join('')}
+                  </select>
+                </td>
+                <td style="display:flex;gap:0.5rem">
+                  <a href="https://wa.me/91${r.phone}" target="_blank" class="btn btn-whatsapp btn-sm" style="font-size:0.75rem;padding:0.3rem 0.7rem">WA</a>
+                </td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load leads. ${err.message}</p>`;
+  }
+}
+
+async function updateLeadStatus(id, status) {
+  try {
+    await api(`/leads/${id}`, { method: 'PUT', body: JSON.stringify({ status }) });
+    showToast('Status updated.', 'success');
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderAdminFees(main) {
+  try {
+    const now = new Date();
+    const month = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
+    const data  = await api(`/fees?month=${month}`);
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Fee <em>Tracker</em> — ${month}</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;margin-bottom:1.5rem">
+        <div class="dash-stat-card"><div class="icon">✅</div><div class="value">₹${data.summary.totalCollected.toLocaleString('en-IN')}</div><div class="label">Collected</div></div>
+        <div class="dash-stat-card"><div class="icon">⏳</div><div class="value">₹${data.summary.totalPending.toLocaleString('en-IN')}</div><div class="label">Pending</div></div>
+      </div>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Student</th><th>Class</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            ${data.fees.map(f => `
+              <tr>
+                <td>${f.userId?.name || '—'}</td>
+                <td>Class ${f.userId?.class || '—'}</td>
+                <td>₹${f.amount.toLocaleString('en-IN')}</td>
+                <td><span class="badge badge-${f.status==='paid'?'saffron':'crimson'}">${f.status}</span></td>
+                <td>
+                  <button onclick="toggleFeeStatus('${f._id}','${f.status}')" class="btn btn-outline btn-sm">
+                    ${f.status === 'paid' ? 'Mark Unpaid' : 'Mark Paid'}
+                  </button>
+                </td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load fees. ${err.message}</p>`;
+  }
+}
+
+async function toggleFeeStatus(id, current) {
+  const newStatus = current === 'paid' ? 'unpaid' : 'paid';
+  try {
+    await api(`/fees/${id}`, { method: 'PUT', body: JSON.stringify({ status: newStatus }) });
+    showToast(`Fee marked as ${newStatus}.`, 'success');
+    renderAdminFees(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderAdminAttendance(main) {
+  const today = new Date().toISOString().split('T')[0];
+  try {
+    const [studentsData, attendanceData] = await Promise.all([
+      api('/users?role=student&limit=50'),
+      api(`/attendance/date/${today}`),
+    ]);
+
+    const students   = studentsData.users;
+    const attended   = attendanceData.records;
+    const attendedIds = attended.map(a => a.userId?._id || a.userId);
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:0.5rem">Attendance <em>Tracker</em></h2>
+      <p style="color:var(--muted);margin-bottom:1.5rem;font-size:0.9rem">Today: ${today}</p>
+      <button onclick="saveAttendance('${today}')" class="btn btn-primary btn-sm" style="margin-bottom:1.5rem">💾 Save Attendance</button>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Student</th><th>Class</th><th>Today</th></tr></thead>
+          <tbody>
+            ${students.map(s => `
+              <tr>
+                <td><strong>${s.name}</strong></td>
+                <td>Class ${s.class}</td>
+                <td>
+                  <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;font-size:0.88rem">
+                    <input type="checkbox" data-uid="${s._id}" ${attendedIds.includes(s._id) ? 'checked' : ''}
+                      style="width:auto;accent-color:var(--saffron)">
+                    Present
+                  </label>
+                </td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load attendance. ${err.message}</p>`;
+  }
+}
+
+async function saveAttendance(date) {
+  const checkboxes = document.querySelectorAll('input[data-uid]');
+  const records = Array.from(checkboxes).map(cb => ({
+    userId: cb.dataset.uid,
+    status: cb.checked ? 'present' : 'absent',
+  }));
+  try {
+    await api('/attendance', { method: 'POST', body: JSON.stringify({ date, records }) });
+    showToast(`✅ Attendance saved for ${date}!`, 'success');
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderAdminResources(main) {
+  try {
+    const data = await api('/resources');
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Upload <em>Notes</em></h2>
+      <div class="card" style="max-width:540px;margin-bottom:1.5rem">
+        <h3 style="font-size:1.1rem;margin-bottom:1.2rem">Upload New Material</h3>
+        <div class="form-group"><label>Title</label><input type="text" id="resTitle" placeholder="e.g. Chapter 4 – Samaas Rules"></div>
+        <div class="form-row">
+          <div class="form-group"><label>For Class</label>
+            <select id="resClass">
+              <option value="All">All Classes</option>
+              ${['6','7','8','9','10'].map(c => `<option value="${c}">Class ${c}</option>`).join('')}
+            </select>
+          </div>
+          <div class="form-group"><label>Category</label>
+            <select id="resCategory">
+              <option>Notes</option><option>Practice Paper</option><option>Grammar Chart</option><option>Question Bank</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label>File (PDF)</label><input type="file" id="resFile" accept=".pdf" style="padding:0.6rem"></div>
+        <button onclick="uploadResource()" class="btn btn-primary">Upload Material</button>
+      </div>
+      <div class="resources-grid">
+        ${data.resources.map(r => `
+          <div class="resource-card">
+            <div class="resource-icon">📄</div>
+            <div class="resource-info">
+              <div class="title">${r.title}</div>
+              <div class="meta">${r.category} · Class ${r.class}</div>
+            </div>
+            <button onclick="deleteResource('${r._id}')" class="btn btn-ghost btn-sm" style="flex-shrink:0;color:var(--crimson)">🗑️</button>
+          </div>`).join('')}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load resources. ${err.message}</p>`;
+  }
+}
+
+async function uploadResource() {
+  const title    = document.getElementById('resTitle').value.trim();
+  const cls      = document.getElementById('resClass').value;
+  const category = document.getElementById('resCategory').value;
+  const file     = document.getElementById('resFile').files[0];
+
+  if (!title || !file) { showToast('Please fill title and choose a file.', 'error'); return; }
+
+  const fd = new FormData();
+  fd.append('title', title);
+  fd.append('class', cls);
+  fd.append('category', category);
+  fd.append('file', file);
+
+  try {
+    await apiUpload('/resources', fd);
+    showToast('✅ Notes uploaded successfully!', 'success');
+    renderAdminResources(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function deleteResource(id) {
+  if (!confirm('Delete this resource?')) return;
+  try {
+    await api(`/resources/${id}`, { method: 'DELETE' });
+    showToast('Resource deleted.', 'success');
+    renderAdminResources(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function renderAdminTests(main) {
+  try {
+    const data = await api('/tests');
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Manage <em>Tests</em></h2>
+      <div class="card" style="max-width:540px;margin-bottom:1.5rem">
+        <h3 style="font-size:1.1rem;margin-bottom:1rem">Create New Test</h3>
+        <div class="form-group"><label>Title</label><input type="text" id="testTitle" placeholder="e.g. Weekly Test 9"></div>
+        <div class="form-row">
+          <div class="form-group"><label>Class</label>
+            <select id="testClass">${['6','7','8','9','10'].map(c=>`<option value="${c}">Class ${c}</option>`).join('')}</select>
+          </div>
+          <div class="form-group"><label>Duration (min)</label><input type="number" id="testDuration" value="30" min="5"></div>
+        </div>
+        <label style="display:flex;align-items:center;gap:0.5rem;font-size:0.9rem;margin-bottom:1rem;cursor:pointer">
+          <input type="checkbox" id="testPublished" style="width:auto;accent-color:var(--saffron)"> Publish immediately
+        </label>
+        <button onclick="createTest()" class="btn btn-primary">Create Test</button>
+      </div>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Title</th><th>Class</th><th>Marks</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody>
+            ${data.tests.map(t => `
+              <tr>
+                <td><strong>${t.title}</strong></td>
+                <td>Class ${t.class}</td>
+                <td>${t.totalMarks}</td>
+                <td><span class="badge badge-${t.isPublished?'saffron':'gold'}">${t.isPublished?'Live':'Draft'}</span></td>
+                <td style="display:flex;gap:0.5rem">
+                  <button onclick="toggleTestPublish('${t._id}',${t.isPublished})" class="btn btn-outline btn-sm" style="font-size:0.75rem">${t.isPublished?'Unpublish':'Publish'}</button>
+                  <button onclick="deleteTest('${t._id}')" class="btn btn-ghost btn-sm" style="color:var(--crimson)">✕</button>
+                </td>
+              </tr>`).join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load tests. ${err.message}</p>`;
+  }
+}
+
+async function createTest() {
+  const payload = {
+    title:       document.getElementById('testTitle').value.trim(),
+    class:       document.getElementById('testClass').value,
+    duration:    parseInt(document.getElementById('testDuration').value),
+    isPublished: document.getElementById('testPublished').checked,
+  };
+  if (!payload.title) { showToast('Enter a test title.', 'error'); return; }
+  try {
+    await api('/tests', { method: 'POST', body: JSON.stringify(payload) });
+    showToast('Test created!', 'success');
+    renderAdminTests(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function toggleTestPublish(id, current) {
+  try {
+    await api(`/tests/${id}`, { method: 'PUT', body: JSON.stringify({ isPublished: !current }) });
+    showToast(`Test ${!current ? 'published' : 'unpublished'}.`, 'success');
+    renderAdminTests(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function deleteTest(id) {
+  if (!confirm('Delete this test and all its questions?')) return;
+  try {
+    await api(`/tests/${id}`, { method: 'DELETE' });
+    showToast('Test deleted.', 'success');
+    renderAdminTests(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+function renderAdminSchedule(main) {
+  main.innerHTML = `
+    <h2 style="margin-bottom:1.5rem">Class <em>Schedule</em></h2>
+    <div class="timetable">
+      <table>
+        <thead><tr><th>Day</th><th>Batch 1 Morning</th><th>Batch 2 Evening</th><th>Online</th></tr></thead>
+        <tbody>
+          ${[
+            ['Monday','Class 6 · 8–9 AM','Class 9 · 5–6 PM','Class 7 · 7–8 PM'],
+            ['Tuesday','Class 7 · 8–9 AM','Class 10 · 5–6 PM','Class 6 · 7–8 PM'],
+            ['Wednesday','Class 8 · 8–9 AM','Class 6 · 5–6 PM','Class 9 · 7–8 PM'],
+            ['Thursday','Class 9 · 8–9 AM','Class 7 · 5–6 PM','Class 10 · 7–8 PM'],
+            ['Friday','Class 10 · 8–9 AM','Class 8 · 5–6 PM','Doubt Class · 7–8 PM'],
+            ['Saturday','Weekly Tests 10 AM–12 PM','–','–'],
+          ].map(r => `<tr>${r.map((c,i) => `<td>${i===0?`<strong>${c}</strong>`:`<div class="time-slot active">${c}</div>`}</td>`).join('')}</tr>`).join('')}
+        </tbody>
+      </table>
+    </div>`;
+}
+
+// ─── DARK MODE ─────────────────────────────────────────────────────
+let dark = false;
+function toggleTheme() {
+  dark = !dark;
+  document.documentElement.dataset.theme = dark ? 'dark' : '';
+  const btn = document.getElementById('themeToggle');
+  if (btn) btn.textContent = dark ? '☀️' : '🌙';
+}
+
+// ─── MOBILE MENU ───────────────────────────────────────────────────
+let mobileOpen = false;
+function toggleMobileMenu() {
+  mobileOpen = !mobileOpen;
+  document.getElementById('mobileMenu')?.classList.toggle('open', mobileOpen);
+}
+
+// ─── FAQ ───────────────────────────────────────────────────────────
+function toggleFaq(el) {
+  el.classList.toggle('open');
+  el.nextElementSibling?.classList.toggle('open');
+}
+
+// ─── TOAST ─────────────────────────────────────────────────────────
+function showToast(msg, type = 'info') {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  const icons = { success: '✅', error: '❌', info: 'ℹ️' };
+  toast.innerHTML = `<span>${icons[type] || 'ℹ️'}</span><span>${msg}</span>`;
+  container.appendChild(toast);
+  setTimeout(() => toast.remove(), 4000);
+}
+
+// ─── SCROLL REVEAL ─────────────────────────────────────────────────
+function initReveal() {
+  const els = document.querySelectorAll('.reveal:not(.visible)');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => observer.observe(el));
+}
+
+// ─── BOOT ──────────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  initReveal();
+  updateNavForAuth();
+
+  // Auto-restore session: if logged in, show correct page
+  const hash = window.location.hash.replace('#', '');
+  if (hash) {
+    navigate(hash);
+  } else {
+    navigate('home');
+  }
+
+  // Update nav login/logout buttons on load
+  const loginBtn  = document.getElementById('navLoginBtn');
+  const logoutBtn = document.getElementById('navLogoutBtn');
+  if (isLoggedIn() && loginBtn)  loginBtn.style.display  = 'none';
+  if (!isLoggedIn() && logoutBtn) logoutBtn.style.display = 'none';
+});
+
+
+/* ══ LIVE CLASS EXTENSION ══ */
+
+/**
+ * ═══════════════════════════════════════════════════════════════════
+ *  LIVE CLASS SYSTEM — Frontend Extension
+ *  Paste this block at the BOTTOM of api-integration.js
+ *  (just before the closing line of the file)
+ * ═══════════════════════════════════════════════════════════════════
+ */
+
+// ─── LIVE NOW BANNER ─────────────────────────────────────────────────────────
+// Call this on page load and periodically to show/hide the banner
+async function checkLiveNow() {
+  try {
+    const data = await api('/analytics/dashboard');
+    const liveClass = data.dashboard.liveNow;
+    let banner = document.getElementById('liveNowBanner');
+
+    if (liveClass) {
+      if (!banner) {
+        banner = document.createElement('div');
+        banner.id = 'liveNowBanner';
+        banner.style.cssText = `
+          position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);
+          background:linear-gradient(135deg,#dc2626,#b91c1c);
+          color:#fff;padding:0.85rem 1.8rem;border-radius:50px;
+          display:flex;align-items:center;gap:1rem;
+          box-shadow:0 8px 28px rgba(220,38,38,0.45);
+          z-index:1500;animation:fadeUp 0.4s var(--ease) both;
+          font-size:0.92rem;font-weight:500;
+        `;
+        document.body.appendChild(banner);
+      }
+      banner.innerHTML = `
+        <span style="display:flex;align-items:center;gap:0.5rem">
+          <span style="width:8px;height:8px;background:#fff;border-radius:50%;animation:livePulse 1s infinite"></span>
+          🔴 <strong>${liveClass.title}</strong> is LIVE now!
+        </span>
+        <button onclick="joinLiveClassById('${liveClass._id}')"
+          style="background:#fff;color:#dc2626;border:none;padding:0.4rem 1.1rem;border-radius:50px;font-weight:700;cursor:pointer;font-size:0.88rem">
+          Join Now →
+        </button>
+        <button onclick="document.getElementById('liveNowBanner').remove()"
+          style="background:transparent;border:none;color:rgba(255,255,255,0.7);cursor:pointer;font-size:1.1rem;padding:0 0.2rem">×</button>
+      `;
+    } else if (banner) {
+      banner.remove();
+    }
+  } catch (_) { /* silently fail — non-critical */ }
+}
+
+// Inject CSS for live pulse animation (once)
+(function injectLiveCSS() {
+  if (document.getElementById('liveClassStyles')) return;
+  const style = document.createElement('style');
+  style.id = 'liveClassStyles';
+  style.textContent = `
+    @keyframes livePulse {
+      0%,100% { opacity:1; transform:scale(1); }
+      50%      { opacity:0.4; transform:scale(1.4); }
+    }
+    .live-badge {
+      display:inline-flex;align-items:center;gap:0.4rem;
+      background:rgba(220,38,38,0.12);color:#dc2626;
+      padding:0.2rem 0.75rem;border-radius:50px;font-size:0.78rem;font-weight:600;
+    }
+    .live-badge .dot {
+      width:6px;height:6px;background:#dc2626;border-radius:50%;
+      animation:livePulse 1s infinite;
+    }
+    .class-card {
+      background:var(--white);border:1px solid var(--border);border-radius:var(--radius);
+      padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:0.75rem;
+      transition:transform var(--trans),box-shadow var(--trans);
+    }
+    .class-card:hover { transform:translateY(-3px);box-shadow:0 10px 28px var(--shadow); }
+    .class-card-header { display:flex;justify-content:space-between;align-items:flex-start;gap:1rem; }
+    .class-card-meta { font-size:0.82rem;color:var(--muted);display:flex;gap:1rem;flex-wrap:wrap; }
+    .class-card-actions { display:flex;gap:0.6rem;flex-wrap:wrap; }
+    .jitsi-modal {
+      position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.85);
+      display:flex;flex-direction:column;
+    }
+    .jitsi-modal-bar {
+      background:var(--ink);padding:0.75rem 1.5rem;display:flex;
+      align-items:center;justify-content:space-between;color:#fff;
+    }
+    .jitsi-modal-bar strong { font-family:var(--ff-head);font-size:1.1rem; }
+    .jitsi-modal iframe { flex:1;width:100%;border:none; }
+    .recording-modal {
+      position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.9);
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      padding:1.5rem;
+    }
+    .recording-modal iframe {
+      width:100%;max-width:900px;aspect-ratio:16/9;border:none;border-radius:10px;
+    }
+    .recording-modal-close {
+      position:absolute;top:1rem;right:1rem;background:rgba(255,255,255,0.15);
+      border:none;color:#fff;width:40px;height:40px;border-radius:50%;
+      font-size:1.3rem;cursor:pointer;
+    }
+  `;
+  document.head.appendChild(style);
+})();
+
+// ─── STATUS BADGE HELPER ──────────────────────────────────────────────────────
+function statusBadge(status) {
+  const map = {
+    live:      `<span class="live-badge"><span class="dot"></span>LIVE</span>`,
+    scheduled: `<span class="badge badge-gold">Scheduled</span>`,
+    completed: `<span class="badge" style="background:rgba(100,100,100,0.1);color:var(--muted)">Completed</span>`,
+  };
+  return map[status] || '';
+}
+
+// ─── FORMAT DATE ──────────────────────────────────────────────────────────────
+function fmtDateTime(dt) {
+  return new Date(dt).toLocaleString('en-IN', {
+    day:'numeric', month:'short', year:'numeric',
+    hour:'2-digit', minute:'2-digit', hour12:true,
+  });
+}
+function fmtDuration(seconds) {
+  if (!seconds) return '—';
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return m > 0 ? `${m}m ${s}s` : `${s}s`;
+}
+
+// ─── LIVE CLASS PAGE (navigate to 'live-classes') ─────────────────────────────
+// Add a page div with id="page-live-classes" to your HTML, or this will inject one.
+function ensureLiveClassPage() {
+  if (document.getElementById('page-live-classes')) return;
+  const page = document.createElement('div');
+  page.id = 'page-live-classes';
+  page.className = 'page';
+  page.style.paddingTop = '68px';
+  page.innerHTML = `
+    <div class="container section">
+      <div class="section-header">
+        <p class="caption">Live Learning</p>
+        <h2>Live <em>Classes</em></h2>
+        <div class="ornament"><span>॥</span></div>
+        <p>Join real-time Sanskrit classes with Sukanti ma'am</p>
+      </div>
+      <div id="liveClassesGrid" style="display:flex;flex-direction:column;gap:1rem;max-width:800px;margin:0 auto"></div>
+    </div>`;
+  document.body.appendChild(page);
+}
+
+async function renderLiveClassesPage() {
+  ensureLiveClassPage();
+  const grid = document.getElementById('liveClassesGrid');
+  if (!grid) return;
+  grid.innerHTML = '<p style="color:var(--muted);text-align:center;padding:2rem">Loading classes…</p>';
+
+  try {
+    const data = await api('/live-classes');
+    const classes = data.classes;
+
+    if (!classes.length) {
+      grid.innerHTML = '<p style="color:var(--muted);text-align:center;padding:2rem">No classes scheduled yet. Check back soon!</p>';
+      return;
+    }
+
+    grid.innerHTML = classes.map(lc => {
+      const canJoin     = lc.status === 'live' || lc.status === 'scheduled';
+      const joinEnabled = lc.status === 'live';
+
+      return `
+        <div class="class-card reveal">
+          <div class="class-card-header">
+            <div>
+              <h3 style="font-size:1.1rem;margin-bottom:0.3rem">${lc.title}</h3>
+              <p style="font-size:0.82rem;color:var(--muted)">Class ${lc.class} · ${lc.courseId?.title || ''}</p>
+            </div>
+            ${statusBadge(lc.status)}
+          </div>
+          <div class="class-card-meta">
+            <span>🗓 ${fmtDateTime(lc.startTime)}</span>
+            <span>⏱ ${fmtDateTime(lc.endTime)}</span>
+          </div>
+          ${lc.description ? `<p style="font-size:0.88rem;color:var(--ink-3)">${lc.description}</p>` : ''}
+          <div class="class-card-actions">
+            ${joinEnabled
+              ? `<button onclick="joinLiveClassById('${lc._id}')" class="btn btn-primary btn-sm">🔴 Join Class</button>`
+              : lc.status === 'scheduled'
+                ? `<button class="btn btn-outline btn-sm" disabled style="opacity:0.5;cursor:not-allowed">⏳ Not started yet</button>`
+                : ''}
+            ${lc.hasRecording
+              ? `<button onclick="viewRecording('${lc._id}')" class="btn btn-outline btn-sm">▶ View Recording</button>`
+              : lc.status === 'completed'
+                ? `<span style="font-size:0.82rem;color:var(--muted);padding:0.5rem 0">No recording yet</span>`
+                : ''}
+          </div>
+        </div>`;
+    }).join('');
+    setTimeout(initReveal, 100);
+  } catch (err) {
+    grid.innerHTML = `<p style="color:var(--muted);text-align:center">Could not load classes. ${err.message}</p>`;
+  }
+}
+
+// ─── JOIN CLASS ───────────────────────────────────────────────────────────────
+async function joinLiveClassById(classId) {
+  if (!isLoggedIn()) {
+    showToast('Please login to join the class.', 'error');
+    return navigate('login');
+  }
+
+  try {
+    const data = await api(`/live-classes/${classId}/join`, { method: 'POST' });
+    openJitsiModal(data.meetingRoomId, data.liveClass.title, classId);
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+function openJitsiModal(roomId, title, classId) {
+  // Remove any existing modal
+  document.getElementById('jitsiModal')?.remove();
+
+  const modal = document.createElement('div');
+  modal.id = 'jitsiModal';
+  modal.className = 'jitsi-modal';
+  modal.innerHTML = `
+    <div class="jitsi-modal-bar">
+      <strong>🔴 ${title}</strong>
+      <button onclick="leaveClass('${classId}')" class="btn btn-outline btn-sm" style="color:#fff;border-color:rgba(255,255,255,0.4)">
+        Leave Class
+      </button>
+    </div>
+    <iframe
+      src="https://meet.jit.si/${roomId}"
+      allow="camera; microphone; fullscreen; display-capture; autoplay"
+      allowfullscreen
+    ></iframe>
+  `;
+  document.body.appendChild(modal);
+  document.body.style.overflow = 'hidden';
+}
+
+async function leaveClass(classId) {
+  document.getElementById('jitsiModal')?.remove();
+  document.body.style.overflow = '';
+
+  try {
+    await api(`/live-classes/${classId}/leave`, { method: 'POST' });
+  } catch (_) { /* non-critical */ }
+
+  showToast('You have left the class.', 'info');
+}
+
+// ─── VIEW RECORDING ───────────────────────────────────────────────────────────
+async function viewRecording(classId) {
+  try {
+    const data = await api(`/recordings/${classId}`);
+    const rec  = data.recording;
+    openRecordingModal(rec.videoUrl, rec.title);
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+function openRecordingModal(videoUrl, title) {
+  document.getElementById('recordingModal')?.remove();
+
+  // Detect YouTube and embed properly
+  let embedUrl = videoUrl;
+  const ytMatch = videoUrl.match(/(?:youtu\.be\/|youtube\.com\/watch\?v=)([a-zA-Z0-9_-]{11})/);
+  if (ytMatch) embedUrl = `https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1`;
+
+  const modal = document.createElement('div');
+  modal.id = 'recordingModal';
+  modal.className = 'recording-modal';
+  modal.innerHTML = `
+    <button class="recording-modal-close" onclick="document.getElementById('recordingModal').remove();document.body.style.overflow=''">×</button>
+    <p style="color:rgba(255,255,255,0.7);margin-bottom:1rem;font-size:0.9rem">▶ ${title || 'Class Recording'}</p>
+    <iframe src="${embedUrl}" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  `;
+  modal.onclick = (e) => { if (e.target === modal) { modal.remove(); document.body.style.overflow = ''; } };
+  document.body.appendChild(modal);
+  document.body.style.overflow = 'hidden';
+}
+
+// ════════════════════════════════════════════════════════════════════
+//  STUDENT DASHBOARD — Live Classes sections
+// ════════════════════════════════════════════════════════════════════
+
+// Call this from the existing loadDashSection switch to add:
+//   case 'live-classes':  await renderStudentLiveClasses(main); break;
+//   case 'recordings':    await renderStudentRecordings(main); break;
+//   case 'class-attendance': await renderStudentClassAttendance(main); break;
+
+async function renderStudentLiveClasses(main) {
+  try {
+    const data = await api('/live-classes');
+    const classes = data.classes;
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Live <em>Classes</em></h2>
+      <div style="display:flex;flex-direction:column;gap:1rem;max-width:700px">
+        ${classes.length ? classes.map(lc => `
+          <div class="class-card">
+            <div class="class-card-header">
+              <div>
+                <h3 style="font-size:1rem;margin-bottom:0.2rem">${lc.title}</h3>
+                <p style="font-size:0.8rem;color:var(--muted)">Class ${lc.class}</p>
+              </div>
+              ${statusBadge(lc.status)}
+            </div>
+            <div class="class-card-meta">
+              <span>🗓 ${fmtDateTime(lc.startTime)}</span>
+            </div>
+            <div class="class-card-actions">
+              ${lc.status === 'live'
+                ? `<button onclick="joinLiveClassById('${lc._id}')" class="btn btn-primary btn-sm">🔴 Join Now</button>`
+                : lc.status === 'scheduled'
+                  ? `<span style="font-size:0.82rem;color:var(--muted)">Starts ${fmtDateTime(lc.startTime)}</span>`
+                  : ''}
+              ${lc.hasRecording
+                ? `<button onclick="viewRecording('${lc._id}')" class="btn btn-outline btn-sm">▶ Recording</button>`
+                : ''}
+            </div>
+          </div>`).join('')
+          : '<p style="color:var(--muted)">No classes scheduled for your class yet.</p>'}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load classes. ${err.message}</p>`;
+  }
+}
+
+async function renderStudentRecordings(main) {
+  try {
+    const data = await api('/recordings');
+    const recs  = data.recordings;
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Class <em>Recordings</em></h2>
+      <div style="display:flex;flex-direction:column;gap:1rem;max-width:700px">
+        ${recs.length ? recs.map(r => `
+          <div class="class-card">
+            <div class="class-card-header">
+              <div>
+                <h3 style="font-size:1rem;margin-bottom:0.2rem">${r.title || r.classId?.title || 'Recording'}</h3>
+                <p style="font-size:0.8rem;color:var(--muted)">
+                  Class ${r.classId?.class} · ${r.classId?.startTime ? fmtDateTime(r.classId.startTime) : ''}
+                </p>
+              </div>
+              <span class="badge badge-gold">Recorded</span>
+            </div>
+            <div class="class-card-actions">
+              <button onclick="openRecordingModal('${r.videoUrl}','${(r.title||'').replace(/'/g,"\\'")}') " class="btn btn-primary btn-sm">▶ Watch</button>
+            </div>
+          </div>`).join('')
+          : '<p style="color:var(--muted)">No recordings available yet.</p>'}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load recordings. ${err.message}</p>`;
+  }
+}
+
+async function renderStudentClassAttendance(main) {
+  try {
+    const data = await api('/live-classes/my-attendance');
+    const records = data.records;
+    const total   = records.length;
+    const present = records.filter(r => r.duration > 0).length;
+    const pct     = total ? Math.round((present / total) * 100) : 0;
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Class <em>Attendance</em></h2>
+      <div class="dashboard-cards" style="margin-bottom:2rem">
+        <div class="dash-stat-card"><div class="icon">📅</div><div class="value">${total}</div><div class="label">Classes Scheduled</div></div>
+        <div class="dash-stat-card"><div class="icon">✅</div><div class="value">${present}</div><div class="label">Classes Attended</div></div>
+        <div class="dash-stat-card"><div class="icon">📊</div><div class="value">${pct}%</div><div class="label">Attendance Rate</div></div>
+        <div class="dash-stat-card"><div class="icon">⏱</div><div class="value">${fmtDuration(data.totalDuration)}</div><div class="label">Total Time</div></div>
+      </div>
+      <div class="table-container">
+        <table>
+          <thead><tr><th>Class</th><th>Date</th><th>Joined</th><th>Duration</th><th>Status</th></tr></thead>
+          <tbody>
+            ${records.length ? records.map(r => `
+              <tr>
+                <td>${r.classId?.title || '—'}</td>
+                <td>${r.classId?.startTime ? fmtDateTime(r.classId.startTime) : '—'}</td>
+                <td>${fmtDateTime(r.joinedAt)}</td>
+                <td>${fmtDuration(r.duration)}</td>
+                <td><span class="badge badge-${r.duration > 0 ? 'saffron' : 'gold'}">${r.status}</span></td>
+              </tr>`).join('')
+              : '<tr><td colspan="5" style="text-align:center;color:var(--muted)">No class attendance records yet.</td></tr>'}
+          </tbody>
+        </table>
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load attendance. ${err.message}</p>`;
+  }
+}
+
+// ════════════════════════════════════════════════════════════════════
+//  ADMIN DASHBOARD — Live Classes section
+// ════════════════════════════════════════════════════════════════════
+
+// Call from existing loadAdminSection switch:
+//   case 'live-classes': await renderAdminLiveClasses(main); break;
+
+async function renderAdminLiveClasses(main) {
+  try {
+    const [classesData, coursesData] = await Promise.all([
+      api('/live-classes'),
+      api('/courses'),
+    ]);
+    const classes = classesData.classes;
+    const courses = coursesData.courses;
+
+    main.innerHTML = `
+      <h2 style="margin-bottom:1.5rem">Manage <em>Live Classes</em></h2>
+
+      <!-- CREATE FORM -->
+      <div class="card" style="max-width:580px;margin-bottom:2rem">
+        <h3 style="font-size:1.05rem;margin-bottom:1.2rem">Schedule New Class</h3>
+        <div class="form-group"><label>Class Title</label>
+          <input type="text" id="lcTitle" placeholder="e.g. Sandhi Rules – Deep Dive">
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Course</label>
+            <select id="lcCourse">
+              ${courses.map(c => `<option value="${c._id}" data-class="${c.class}">Class ${c.class} – ${c.title}</option>`).join('')}
+            </select>
+          </div>
+          <div class="form-group"><label>Class</label>
+            <select id="lcClass">${['6','7','8','9','10'].map(c=>`<option value="${c}">Class ${c}</option>`).join('')}</select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Start Time</label>
+            <input type="datetime-local" id="lcStart">
+          </div>
+          <div class="form-group"><label>End Time</label>
+            <input type="datetime-local" id="lcEnd">
+          </div>
+        </div>
+        <div class="form-group"><label>Description (optional)</label>
+          <input type="text" id="lcDesc" placeholder="Topics to be covered…">
+        </div>
+        <button onclick="createLiveClass()" class="btn btn-primary">Schedule Class</button>
+      </div>
+
+      <!-- CLASS LIST -->
+      <div style="display:flex;flex-direction:column;gap:1rem">
+        ${classes.length ? classes.map(lc => `
+          <div class="class-card">
+            <div class="class-card-header">
+              <div>
+                <h3 style="font-size:1rem;margin-bottom:0.2rem">${lc.title}</h3>
+                <p style="font-size:0.8rem;color:var(--muted)">Class ${lc.class} · ${fmtDateTime(lc.startTime)}</p>
+              </div>
+              ${statusBadge(lc.status)}
+            </div>
+            <div class="class-card-meta">
+              <span>🔗 Room: <code style="font-size:0.78rem;color:var(--saffron)">${lc.meetingRoomId}</code></span>
+            </div>
+            <div class="class-card-actions">
+              ${lc.status === 'scheduled'
+                ? `<button onclick="adminStartClass('${lc._id}')" class="btn btn-primary btn-sm">🔴 Start Class</button>`
+                : ''}
+              ${lc.status === 'live'
+                ? `<button onclick="joinLiveClassById('${lc._id}')" class="btn btn-primary btn-sm">Join as Host</button>
+                   <button onclick="adminEndClass('${lc._id}')" class="btn btn-outline btn-sm">⏹ End Class</button>`
+                : ''}
+              ${lc.status === 'completed'
+                ? `<button onclick="showAddRecordingForm('${lc._id}')" class="btn btn-outline btn-sm">+ Add Recording</button>`
+                : ''}
+              ${lc.hasRecording
+                ? `<button onclick="viewRecording('${lc._id}')" class="btn btn-ghost btn-sm">▶ View</button>`
+                : ''}
+              <button onclick="viewClassAttendance('${lc._id}','${lc.title.replace(/'/g,"\\'")}')" class="btn btn-ghost btn-sm">👥 Attendance</button>
+              <button onclick="deleteAdminClass('${lc._id}')" class="btn btn-ghost btn-sm" style="color:var(--crimson)">✕</button>
+            </div>
+          </div>`).join('')
+          : '<p style="color:var(--muted)">No classes yet. Schedule one above!</p>'}
+      </div>`;
+  } catch (err) {
+    main.innerHTML = `<p style="color:var(--muted)">Could not load classes. ${err.message}</p>`;
+  }
+}
+
+async function createLiveClass() {
+  const payload = {
+    title:       document.getElementById('lcTitle')?.value.trim(),
+    courseId:    document.getElementById('lcCourse')?.value,
+    class:       document.getElementById('lcClass')?.value,
+    description: document.getElementById('lcDesc')?.value.trim(),
+    startTime:   document.getElementById('lcStart')?.value,
+    endTime:     document.getElementById('lcEnd')?.value,
+  };
+
+  if (!payload.title || !payload.courseId || !payload.startTime || !payload.endTime) {
+    showToast('Please fill title, course, start and end time.', 'error');
+    return;
+  }
+  try {
+    await api('/live-classes', { method: 'POST', body: JSON.stringify(payload) });
+    showToast('✅ Class scheduled!', 'success');
+    renderAdminLiveClasses(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function adminStartClass(classId) {
+  try {
+    await api(`/live-classes/${classId}/start`, { method: 'POST' });
+    showToast('🔴 Class is now LIVE!', 'success');
+    renderAdminLiveClasses(document.getElementById('adminMain'));
+    checkLiveNow(); // update banner
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function adminEndClass(classId) {
+  if (!confirm('End this class? Attendance will be auto-saved.')) return;
+  try {
+    await api(`/live-classes/${classId}/end`, { method: 'POST' });
+    showToast('Class ended. Attendance saved.', 'success');
+    renderAdminLiveClasses(document.getElementById('adminMain'));
+    checkLiveNow();
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function deleteAdminClass(classId) {
+  if (!confirm('Delete this class? All attendance records will be removed.')) return;
+  try {
+    await api(`/live-classes/${classId}`, { method: 'DELETE' });
+    showToast('Class deleted.', 'success');
+    renderAdminLiveClasses(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+function showAddRecordingForm(classId) {
+  const existing = document.getElementById('recForm');
+  if (existing) existing.remove();
+
+  const div = document.createElement('div');
+  div.id = 'recForm';
+  div.style.cssText = 'position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;padding:1rem';
+  div.innerHTML = `
+    <div style="background:var(--white);border-radius:var(--radius);padding:2rem;max-width:480px;width:100%;position:relative">
+      <button onclick="document.getElementById('recForm').remove()" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--muted)">×</button>
+      <h3 style="margin-bottom:1.5rem;font-size:1.1rem">Add Recording</h3>
+      <div class="form-group"><label>Video URL (YouTube, Drive, Vimeo…)</label>
+        <input type="url" id="recUrl" placeholder="https://youtu.be/...">
+      </div>
+      <div class="form-group"><label>Title (optional)</label>
+        <input type="text" id="recTitle" placeholder="Auto-filled from class title">
+      </div>
+      <button onclick="submitRecording('${classId}')" class="btn btn-primary" style="width:100%">Save Recording</button>
+    </div>`;
+  document.body.appendChild(div);
+}
+
+async function submitRecording(classId) {
+  const videoUrl = document.getElementById('recUrl')?.value.trim();
+  const title    = document.getElementById('recTitle')?.value.trim();
+  if (!videoUrl) { showToast('Please enter a video URL.', 'error'); return; }
+
+  try {
+    await api('/recordings', { method: 'POST', body: JSON.stringify({ classId, videoUrl, title }) });
+    showToast('✅ Recording saved!', 'success');
+    document.getElementById('recForm')?.remove();
+    renderAdminLiveClasses(document.getElementById('adminMain'));
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+async function viewClassAttendance(classId, title) {
+  try {
+    const data = await api(`/live-classes/${classId}/attendance`);
+    const records = data.records;
+
+    const modal = document.createElement('div');
+    modal.style.cssText = 'position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;padding:1rem';
+    modal.innerHTML = `
+      <div style="background:var(--white);border-radius:var(--radius);max-width:640px;width:100%;max-height:80vh;overflow-y:auto;padding:2rem;position:relative">
+        <button onclick="this.closest('[style*=fixed]').remove()" style="position:absolute;top:1rem;right:1rem;background:none;border:none;font-size:1.3rem;cursor:pointer">×</button>
+        <h3 style="margin-bottom:1.5rem">Attendance — ${title}</h3>
+        <p style="color:var(--muted);font-size:0.85rem;margin-bottom:1rem">${records.length} student(s) joined</p>
+        <table style="width:100%;border-collapse:collapse">
+          <thead style="background:var(--ivory-2)">
+            <tr>
+              <th style="padding:0.7rem 1rem;text-align:left;font-size:0.78rem;color:var(--muted)">Student</th>
+              <th style="padding:0.7rem 1rem;text-align:left;font-size:0.78rem;color:var(--muted)">Joined At</th>
+              <th style="padding:0.7rem 1rem;text-align:left;font-size:0.78rem;color:var(--muted)">Duration</th>
+              <th style="padding:0.7rem 1rem;text-align:left;font-size:0.78rem;color:var(--muted)">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${records.length ? records.map(r => `
+              <tr style="border-top:1px solid var(--border)">
+                <td style="padding:0.7rem 1rem">
+                  <strong style="font-size:0.9rem">${r.userId?.name || '—'}</strong>
+                  <div style="font-size:0.78rem;color:var(--muted)">Class ${r.userId?.class}</div>
+                </td>
+                <td style="padding:0.7rem 1rem;font-size:0.85rem">${fmtDateTime(r.joinedAt)}</td>
+                <td style="padding:0.7rem 1rem;font-size:0.85rem">${fmtDuration(r.duration)}</td>
+                <td style="padding:0.7rem 1rem">
+                  <span class="badge badge-${r.status==='joined'?'saffron':'gold'}">${r.status}</span>
+                </td>
+              </tr>`).join('')
+              : '<tr><td colspan="4" style="text-align:center;color:var(--muted);padding:1.5rem">No one joined yet.</td></tr>'}
+          </tbody>
+        </table>
+      </div>`;
+    modal.onclick = e => { if (e.target === modal) modal.remove(); };
+    document.body.appendChild(modal);
+  } catch (err) {
+    showToast(err.message, 'error');
+  }
+}
+
+// ─── PATCH: extend existing navigate() to handle 'live-classes' page ─────────
+// Wrap the original navigate to intercept the new page
+(function patchNavigate() {
+  const _orig = window.navigate;
+  window.navigate = function (page) {
+    if (page === 'live-classes') {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      ensureLiveClassPage();
+      document.getElementById('page-live-classes').classList.add('active');
+      document.querySelectorAll('[data-page]').forEach(a =>
+        a.classList.toggle('active', a.dataset.page === 'live-classes')
+      );
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderLiveClassesPage();
+      return;
+    }
+    _orig(page);
+  };
+})();
+
+// ─── PATCH: extend loadDashSection to add live class tabs ────────────────────
+(function patchDashSection() {
+  const _orig = window.loadDashSection;
+  window.loadDashSection = async function (s) {
+    const main = document.getElementById('dashMain');
+    if (!main) return;
+    if (s === 'live-classes')     { main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>'; await renderStudentLiveClasses(main); return; }
+    if (s === 'recordings')       { main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>'; await renderStudentRecordings(main); return; }
+    if (s === 'class-attendance') { main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>'; await renderStudentClassAttendance(main); return; }
+    return _orig(s);
+  };
+})();
+
+// ─── PATCH: extend loadAdminSection to add live classes tab ──────────────────
+(function patchAdminSection() {
+  const _orig = window.loadAdminSection;
+  window.loadAdminSection = async function (s) {
+    const main = document.getElementById('adminMain');
+    if (!main) return;
+    if (s === 'live-classes') { main.innerHTML = '<p style="color:var(--muted);padding:2rem">Loading…</p>'; await renderAdminLiveClasses(main); return; }
+    return _orig(s);
+  };
+})();
+
+// ─── INIT: check live banner on load + every 60 seconds ──────────────────────
+document.addEventListener('DOMContentLoaded', () => {
+  if (isLoggedIn()) {
+    checkLiveNow();
+    setInterval(checkLiveNow, 60_000);
+  }
+});
+
+</script>
+</body>
+</html>
